@@ -1,0 +1,25 @@
+{
+  "title": "Sample size assumptions and their realization in critical care randomized trials: protocol and prompts",
+  "description": "<p>Materials for the protocol registered on OSF (doi:10.17605/OSF.IO/7YNBT): the registered protocol (version 1, 26 November 2026) and the prompts given to the language models that screened PubMed records and extracted data from full texts of randomized trials in critical care. Each prompt is the exact text given to the models. Code, extracted data and results will be added at publication.</p>",
+  "upload_type": "other",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {"name": "Zampieri, Fernando G.", "affiliation": "University of Alberta"},
+    {"name": "Ezekowitz, Justin A.", "affiliation": "University of Alberta"},
+    {"name": "Bagshaw, Sean M.", "affiliation": "University of Alberta"}
+  ],
+  "keywords": [
+    "critical care",
+    "randomized controlled trials",
+    "sample size",
+    "meta-research",
+    "large language models",
+    "protocol"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://doi.org/10.17605/OSF.IO/7YNBT", "relation": "isSupplementTo"}
+  ]
+}
