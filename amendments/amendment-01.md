@@ -1,7 +1,7 @@
 # Amendment 1 to the protocol
 
 *Sample size assumptions and their realization in critical care randomized trials. Registered
-protocol: doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 27 November 2026.*
+protocol: doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 27-28 November 2026.*
 
 **1. Additional data item: planned sample size per group.** The first extraction prompt recorded the
 planned sample size as not reported when a report printed only a number per group. A further
@@ -47,3 +47,24 @@ trials contribute an effect ratio and why the others do not.
 **6. Eligibility correction.** One included report was found on reading to be a simulation trial (the
 units randomized were not patients) and was excluded after extraction, as the eligibility criteria
 require. The analysed sample is 670 of 1,663 eligible reports.
+
+**7. Consistency checks on agreed values.** Values on which both extractors agreed were checked against
+other values in the same report, in reports that contribute to a main estimate: assumed rates against the
+assumed difference, superiority trials with equal assumed rates, enrolment against early stopping, number
+analysed against arm size, p value against confidence interval, and significance levels outside 0.001 to
+0.2. Flagged values were re-read blind by the adjudicating model, or by a zero-retention model for reports
+without a reuse licence, and every contradiction was settled by an investigator. Three coding rules were
+made explicit: the planned sample size is the number of participants the trial planned to enrol, including
+any allowance for dropout, as first specified; a trial stopped early when it ended before the target in
+force at the time, including an interim stop and the end of a fixed recruitment period short of the
+target; and when the planned number counts clusters, enrolment is compared in clusters.
+
+**8. Additional data item: randomization design and matched planned and randomized numbers.** Cluster,
+multi-arm, factorial, crossover and platform designs, and reports covering part of a larger trial, can
+state the planned and the randomized number over different groups or units. A further extraction prompt,
+applied to all included reports with the same two-extractor, panel and adjudication procedure, records
+the design, the number of arms, whether the report covers the whole trial, and the planned and randomized
+numbers of participants (and of clusters) for the comparison reported. For reports with a design other
+than a two-arm parallel trial, or covering part of a trial, enrolment is compared on these matched
+numbers; the previous comparison is reported as a sensitivity analysis. Investigator decisions take
+precedence. The prompt will be shared with the study materials.

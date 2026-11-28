@@ -27,7 +27,7 @@ at publication. Article text is not shared.
 ## Versions
 
 - 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
-- 1.1.0: amendment 1, the call 5 extraction prompt and the check prompts (including the units check).
+- 1.1.0: amendment 1, the call 5 and call 6 extraction prompts and the check prompts (including the units check, early stopping and number randomized).
 
 ## Licence
 
