@@ -24,7 +24,7 @@ re-extraction, and the adjudication instruction, written for disagreements, was 
 Contradictions that remain (for example between the two early-stopping items) are settled by an
 investigator in one decision per report. Early stopping refers to the randomized comparison the report
 describes: in a platform or multi-arm trial, a comparison closed at an interim analysis (for example
-a control arm closed for benefit) counts as stopped early even when the platform continued. Changed values are flagged by
+a control arm closed for benefit) counts as stopped early even when the platform continued. An event-driven trial that reached its target number of events counts as completed. Changed values are flagged by
 source, and the original values are kept for comparison.
 
 **3. Additional analysis: derived assumed intervention-group rates.** For binary superiority trials
