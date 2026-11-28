@@ -53,7 +53,9 @@ other values in the same report, in reports that contribute to a main estimate: 
 assumed difference, superiority trials with equal assumed rates, enrolment against early stopping, number
 analysed against arm size, p value against confidence interval, and significance levels outside 0.001 to
 0.2. Flagged values were re-read blind by the adjudicating model, or by a zero-retention model for reports
-without a reuse licence, and every contradiction was settled by an investigator. Three coding rules were
+without a reuse licence, and contradictions were settled by an investigator (a few remained open at the time
+of writing). Trials enrolling under 90% of the planned number but coded as not stopped early were re-read
+blind for the same purpose. Three coding rules were
 made explicit: the planned sample size is the number of participants the trial planned to enrol, including
 any allowance for dropout, as first specified; a trial stopped early when it ended before the target in
 force at the time, including an interim stop and the end of a fixed recruitment period short of the
