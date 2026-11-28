@@ -8,14 +8,26 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
 ## Contents
 
 - `protocol/`: the registered protocol (version 1, 26 November 2026), in Word and Markdown.
+- `amendments/`: dated amendments to the registered protocol. Amendment 1 (27 November 2026): an
+  additional data item (planned sample size per group), re-checks after an audit of the decision
+  trail, derived assumed intervention-group rates as an additional analysis, and the extended
+  verification.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
   texts: sample size and results (v0.6), governance and safety (v0.7), design and assumed effects
-  (v0.1), and funding and back matter (v0.2).
+  (v0.1), funding and back matter (v0.2), and planned sample size per group (v0.1, amendment 1).
+- `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
+  (outcome direction, event polarity, effect direction, assumed intervention-group rate). The first
+  line of each file states what input followed the instructions.
 
-Each prompt is the exact text given to the models as the system prompt. Code, extracted data and
-results will be added at publication. Article text is not shared.
+Each prompt is the exact text given to the models. Code, extracted data and results will be added
+at publication. Article text is not shared.
+
+## Versions
+
+- 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
+- 1.1.0: amendment 1, the call 5 extraction prompt and the check prompts.
 
 ## Licence
 
