@@ -1,4 +1,4 @@
-<!-- Input: Appended to the extraction prompt of the call concerned; the report and the disputed columns, with candidate values under letters in random order and without their source, follow. -->
+<!-- Input: appended to the extraction prompt of the call concerned; the report and the columns to settle, with candidate values under letters in random order and without their source, follow. The same text was used for the re-checks of amendment 1, including cells where both extractors had agreed and cells with a single candidate; there a confirmation is weaker than a blind re-extraction. -->
 
 =====
 ADJUDICATION TASK. The text above defines the columns. Ignore its output instructions.

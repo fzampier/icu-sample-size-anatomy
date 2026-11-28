@@ -11,13 +11,20 @@ randomized groups. Where no total is printed, the total is derived as the number
 number of groups, or the sum of the group numbers. Results are reported for printed totals and,
 separately, for printed or derived totals. The prompt will be shared with the study materials.
 
-**2. Re-checks after an independent audit.** An audit of the decision trail (saved model answers and
-final values) identified three patterns, each re-checked by the adjudicating model with the report and
+**2. Re-checks after an audit.** An audit of the decision trail by a second AI coding agent (OpenAI
+Codex, from the developer of the second extractor), working from the saved model answers and final
+values, identified three patterns, each re-checked by the adjudicating model with the report and the
 candidate values presented in random order: (a) assumed risk or mean differences recorded as the two
 arm values rather than their difference; (b) cells where both extractors recorded "not reported" but
 at least six of the eight panel models gave the same number, restricted to the columns used in the
 analysis; (c) internally inconsistent cells (early stopping, arm assignment, events exceeding the
-number analysed, planned size inconsistent with the stated assumptions). Changed values are flagged by
+number analysed, planned size inconsistent with the stated assumptions). These re-checks show the
+candidate values; where only one candidate was shown, a confirmation is weaker than a blind
+re-extraction, and the adjudication instruction, written for disagreements, was used unchanged.
+Contradictions that remain (for example between the two early-stopping items) are settled by an
+investigator in one decision per report. Early stopping refers to the randomized comparison the report
+describes: in a platform or multi-arm trial, a comparison closed at an interim analysis (for example
+a control arm closed for benefit) counts as stopped early even when the platform continued. Changed values are flagged by
 source, and the original values are kept for comparison.
 
 **3. Additional analysis: derived assumed intervention-group rates.** For binary superiority trials
@@ -29,3 +36,10 @@ additional analysis; the primary analysis uses rates as printed.
 **4. Verification.** The adjudicating model's blind re-extraction of the openly licensed reports in
 the verification sample is extended to the funding and back-matter items and to the new planned
 sample size item.
+
+**5. Units check for continuous effect comparisons.** For each continuous comparison contributing an
+effect ratio, the adjudicating model reads the report blind and gives the assumed difference and the
+reported estimate with their units. A ratio is kept only when both numbers match the extracted ones and
+their units are identical or convertible within a fixed table (time, volume, mass, percentage points
+against proportions); otherwise it is excluded with its reason. An availability table reports which
+trials contribute an effect ratio and why the others do not.
