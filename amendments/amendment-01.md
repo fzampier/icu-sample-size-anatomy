@@ -43,3 +43,7 @@ reported estimate with their units. A ratio is kept only when both numbers match
 their units are identical or convertible within a fixed table (time, volume, mass, percentage points
 against proportions); otherwise it is excluded with its reason. An availability table reports which
 trials contribute an effect ratio and why the others do not.
+
+**6. Eligibility correction.** One included report was found on reading to be a simulation trial (the
+units randomized were not patients) and was excluded after extraction, as the eligibility criteria
+require. The analysed sample is 670 of 1,663 eligible reports.
