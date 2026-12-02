@@ -1,7 +1,7 @@
 # Amendment 1 to the protocol
 
 *Sample size assumptions and their realization in critical care randomized trials. Registered
-protocol: doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 27-28 November 2026.*
+protocol: doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 27 November to 2 December 2026.*
 
 **1. Additional data item: planned sample size per group.** The first extraction prompt recorded the
 planned sample size as not reported when a report printed only a number per group. A further
@@ -71,3 +71,5 @@ than a two-arm parallel trial, or covering part of a trial, enrolment is compare
 numbers; the previous comparison is reported as a sensitivity analysis. Investigator decisions take
 precedence. The prompt will be shared with the study materials. The prompt was piloted on 15 reports, 2 of them in the verification sample; the blind re-extraction of
 this item is reported with and without those 2 reports.
+
+**9. Supplements in old Word format.** Supplements saved as old Word files (.doc) were not read in the first extraction. After the first analysis, the 52 reports with such supplements were extracted again with them, by the same procedure; one report moved to the panel alone because its supplements had no open licence.
