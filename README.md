@@ -16,10 +16,11 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
   texts: sample size and results (v0.6), governance and safety (v0.7), design and assumed effects
-  (v0.1), funding and back matter (v0.2), and planned sample size per group (v0.1, amendment 1).
+  (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1)
+  and design and matched planned and randomized numbers (v0.1).
 - `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
-  continuous effects). The first line of each file states what input followed the instructions.
+  continuous effects, early stopping, number randomized). The first line of each file states what input followed the instructions.
 
 Each prompt is the exact text given to the models. Code, extracted data and results will be added
 at publication. Article text is not shared.
