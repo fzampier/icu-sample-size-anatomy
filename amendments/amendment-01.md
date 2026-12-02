@@ -69,4 +69,5 @@ the design, the number of arms, whether the report covers the whole trial, and t
 numbers of participants (and of clusters) for the comparison reported. For reports with a design other
 than a two-arm parallel trial, or covering part of a trial, enrolment is compared on these matched
 numbers; the previous comparison is reported as a sensitivity analysis. Investigator decisions take
-precedence. The prompt will be shared with the study materials.
+precedence. The prompt will be shared with the study materials. The prompt was piloted on 15 reports, 2 of them in the verification sample; the blind re-extraction of
+this item is reported with and without those 2 reports.
