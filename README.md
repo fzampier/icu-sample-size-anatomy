@@ -9,11 +9,12 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
 
 - `protocol/`: the registered protocol (version 1, 26 November 2026), in Word and Markdown.
 - `amendments/`: dated amendments to the registered protocol. Amendment 1 (27 November to
-  2 December 2026): an additional data item (planned sample size per group), re-checks after an audit
+  3 December 2026): an additional data item (planned sample size per group), re-checks after an audit
   of the decision trail (with the early-stopping rule for platform trials), derived assumed
   intervention-group rates as an additional analysis, the extended verification, a units check for
   continuous effects, an eligibility correction, consistency checks on agreed values, randomization
-  design with matched planned and randomized numbers, and supplements in old Word format.
+  design with matched planned and randomized numbers, supplements in old Word format, and blind
+  re-reads of planned totals.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
