@@ -21,7 +21,7 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   texts: sample size and results (v0.6), governance and safety (v0.7), design and assumed effects
   (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1)
   and design and matched planned and randomized numbers (v0.1).
-- `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
+- `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks (9: the planned-totals re-read)
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
   continuous effects, early stopping, number randomized). The first line of each file states what input followed the instructions.
 
