@@ -1,6 +1,6 @@
 {
   "title": "Sample size assumptions and their realization in critical care randomized trials: protocol and prompts",
-  "description": "<p>Materials for the protocol registered on OSF (doi:10.17605/OSF.IO/7YNBT): the registered protocol (version 1, 26 November 2026), amendment 1 (27 November 2026), and the prompts given to the language models that screened PubMed records, extracted data from full texts of randomized trials in critical care, adjudicated disagreements and ran consistency checks. Each prompt is the exact text given to the models. Code, extracted data and results will be added at publication.</p>",
+  "description": "<p>Materials for the protocol registered on OSF (doi:10.17605/OSF.IO/7YNBT): the registered protocol (version 1, 26 November 2026), amendment 1 (27 November to 9 December 2026), the prompts given to the language models that screened PubMed records, extracted data from full texts of randomized trials in critical care, adjudicated disagreements and ran consistency checks, and the list of eligible reports with the reason each was or was not included. Each prompt is the exact text given to the models. Code, extracted data and results will be added at publication.</p>",
   "upload_type": "other",
   "access_right": "open",
   "license": "cc-by-4.0",
