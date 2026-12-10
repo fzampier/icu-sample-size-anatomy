@@ -9,21 +9,30 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
 
 - `protocol/`: the registered protocol (version 1, 26 November 2026), in Word and Markdown.
 - `amendments/`: dated amendments to the registered protocol. Amendment 1 (27 November to
-  8 December 2026): an additional data item (planned sample size per group), re-checks after an audit
+  9 December 2026): an additional data item (planned sample size per group), re-checks after an audit
   of the decision trail (with the early-stopping rule for platform trials), derived assumed
   intervention-group rates as an additional analysis, the extended verification, a units check for
   continuous effects, an eligibility correction, consistency checks on agreed values, randomization
   design with matched planned and randomized numbers, supplements in old Word format, blind
-  re-reads of planned totals, and posterior probabilities of benefit and harm in Bayesian trials.
+  re-reads of planned totals, posterior probabilities of benefit and harm in Bayesian trials,
+  exploratory figures (trends by year, type M error, distribution of z values), and further data
+  items suggested by co-investigators (countries, disease area, intervention type, pilot work,
+  how early stops were decided, and PRECIS-2 scores).
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
   texts: sample size and results (v0.6), governance and safety (v0.7), design and assumed effects
-  (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1)
-  and design and matched planned and randomized numbers (v0.1).
-- `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks (9: the planned-totals re-read; 10: posterior probabilities in Bayesian trials)
+  (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1),
+  design and matched planned and randomized numbers (v0.1), and trial characteristics and PRECIS-2
+  (v0.2).
+- `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
-  continuous effects, early stopping, number randomized). The first line of each file states what input followed the instructions.
+  continuous effects, early stopping, number randomized, the planned-totals re-read, and posterior
+  probabilities in Bayesian trials). The first line of each file states what input followed the
+  instructions.
+- `reports/eligible_reports.csv`: the 1,663 eligible reports (PubMed ID, DOI, journal, year, registry
+  numbers, journal group), whether each was included (670) and, if not, why (no open-access full
+  text found, 981; full text not verifiable as the published or accepted version, 12).
 
 Each prompt is the exact text given to the models. Code, extracted data and results will be added
 at publication. Article text is not shared.
@@ -31,7 +40,8 @@ at publication. Article text is not shared.
 ## Versions
 
 - 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
-- 1.1.0: amendment 1, the call 5 and call 6 extraction prompts and the check prompts (including the units check, early stopping and number randomized).
+- 1.1.0 (9 December 2026): amendment 1, the three extraction prompts added under it, the check
+  prompts, and the list of eligible reports.
 
 ## Licence
 
