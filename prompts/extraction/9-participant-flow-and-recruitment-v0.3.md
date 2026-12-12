@@ -9,7 +9,9 @@ Rules:
 - Numbers: digits only, without thousands separators, words or units. Do not round.
 - Every number below counts participants (patients, or admissions when the report counts admissions),
   also in a cluster or stepped-wedge trial: there, count the participants enrolled in the randomized
-  clusters, and give the number of clusters only in randomized_clusters. Leave out participants of a
+  clusters, and give the number of clusters only in randomized_clusters. When the trial randomized
+  something other than participants or clusters (flow_unit other: for example catheters, limbs or
+  episodes), count those units. Leave out participants of a
   run-in, baseline or observational period who were not part of the randomized comparison.
 - A list column holds one entry per randomized group, in the order the report uses, written
   label=number and separated by semicolons, for example: early=412; standard=405. Use short labels and the
