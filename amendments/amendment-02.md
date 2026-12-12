@@ -191,17 +191,21 @@ are not read.
 Pilot. The prompts were piloted on 41 reports: 9 in which the screen of item 8 or an earlier audit had examined the
 numbers, 10 others with a number randomized decided by an investigator, and 22 drawn at random by format; none
 was in the verification sample. With the first version of the flow prompt the two extractors agreed on 91% of cells.
-The prompt was revised once (numbers always count participants, also in cluster trials; zero against not reported;
-imputation; the source of the number randomized; counts given per eligibility criterion are added up) and the
-pilot was repeated: 93% of cells agreed. One extractor gave the investigator-decided number randomized in all
-10 reports and the other in 9. For the prompt on the basis of the calculation, 93% of cells agreed. If the
+The prompt was revised twice (numbers always count participants, also in cluster trials, or the units randomized
+when these were neither participants nor clusters; zero against not reported; imputation; the source of the number
+randomized; counts given per eligibility criterion are added up) and the pilot was repeated each time: 93% and then
+94% of cells agreed. One extractor gave the investigator-decided number randomized in all 10 reports and the other
+in 9; after adjudication all 10 were reproduced. For the prompt on the basis of the calculation, 93% of cells
+agreed. If the
 prompts are unchanged after the investigators' review, the pilot answers of the last version stand; otherwise every
 report is read with the final version.
 
 Use of the new values. Fixed before the full run. In the first report, the number randomized from this extraction
 (agreed by the two extractors or adjudicated) replaces the number from the earlier extraction in the comparison of
 enrolment with the planned number; the differences are listed and the earlier values are kept for comparison.
-Investigator decisions take precedence. The proportion of randomized participants who started the assigned
+For reports whose enrolment is compared on design-matched numbers (amendment 1, item 8), the new number counts all
+randomized groups and may not be the comparison reported: there, differences are listed for an investigator's
+decision and nothing is replaced automatically. Investigator decisions take precedence. The proportion of randomized participants who started the assigned
 intervention and the proportion analysed for the primary outcome are described. Reasons for not being randomized are
 described as proportions of patients assessed and, where each patient is counted under one reason, of patients
 eligible. The items on the basis of the calculation are descriptive and belong to the later report on whether a
