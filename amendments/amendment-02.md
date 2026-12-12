@@ -1,0 +1,214 @@
+# Amendment 2 to the protocol
+
+*Sample size assumptions and their realization in critical care randomized trials. Registered protocol:
+doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 12 December 2026. Amendment 1
+is unchanged.*
+
+**1. Main analysis of the effect ratio.** The ratio of the observed to the assumed effect is reported for
+all trials in which it can be calculated, including those whose assumed intervention-group rate was derived
+from the assumed control-group rate and the stated effect (amendment 1, item 3). Results without derived
+rates are given as a sensitivity analysis. The numbers of trials contributing by each route are reported.
+
+**2. Additional extraction: values of the primary outcome in each group.** Many reports state the
+difference the trial was designed to detect but give no matching effect estimate: trials with continuous
+outcomes often report a mean or median per group and a P value, and trials planned on an absolute
+difference in event rates may report only a relative effect. For these reports a further prompt was given
+to the two extractors, with the same adjudication as before. It records, for the first primary outcome at
+the time point of the primary analysis: the summary reported in each group (mean, median or proportion) and
+its unit, whether a higher value is better or worse for patients, the standard deviation in each group, the
+difference assumed in the sample-size calculation with its kind and unit, the group expected to do better,
+and whether the calculation and the reported values refer to the same outcome and time point.
+
+Reports read: superiority trials without an effect ratio that had (a) a continuous primary outcome and a
+numeric assumed effect, or (b) a binary or time-to-event primary outcome with an assumed absolute
+difference and no usable observed event rates or no stated direction of benefit. Thirty trials with a
+continuous outcome that already had a ratio from a reported mean difference were read in the same way, to
+compare the two routes.
+
+The rules were fixed before the full run (after a test on five reports, which led to one change: a score printed without a unit on both sides counts as the same unit):
+- The size of the assumed effect remains as first extracted. The new reading of the assumed difference is a
+  check: a ratio is calculated only when the two agree (within 1%).
+- A ratio requires both group values, the same outcome and time point, and a stated direction of benefit.
+  The observed benefit is the difference between the groups in the direction that is better for patients,
+  with its sign reversed when the control group was expected to do better.
+- An assumed difference in the unit of the outcome is compared with the difference between the group
+  values, only when the units are the same (or neither is stated). An assumed relative difference is
+  compared with the difference as a fraction of the control-group value. An assumed standardized difference
+  is compared with the difference divided by the pooled standard deviation of the two groups. For event
+  outcomes, the difference between the two reported proportions is compared with the assumed absolute
+  difference.
+- A ratio from group values is used only for a trial with no ratio from the earlier extraction; it never
+  replaces one. Ratios from group medians against an assumed mean are reported with, and separately from,
+  the like-for-like comparisons.
+- For the thirty comparison trials, the two routes agree when the ratios have the same sign and differ by
+  at most 0.15 or 20%. If fewer than 80% agree, ratios from group values are not used and the result is
+  reported.
+
+Result and change to the rule. Of the thirty comparison trials, 24 had a ratio by both routes and 18
+agreed (75%), below the threshold. Agreement differed by the summary reported: 18 of 20 with group means,
+0 of 4 with group medians set against an assumed difference in means. The investigators therefore decided
+(9 December 2026) to use ratios from group means and from event proportions in the main analysis, and
+ratios from group medians only in a sensitivity analysis. Of 180 reports read, 35 gained a ratio for the
+main analysis (16 from group means, 19 from event proportions); 21 ratios from group medians enter the
+sensitivity analysis only. Results without any ratio from group values are reported as a second
+sensitivity analysis.
+
+**3. Check of the direction of assumptions in trials with a significant result.** For every trial with
+P < 0.05 and an effect ratio, a model (Claude Fable 5.2; one panel model for reports without an open
+licence) read the report without the extracted values and gave the group the sample-size calculation
+expected to do better, the value assumed in each group, and the group that did better on the primary
+outcome. Disagreements with the extraction (assumed values exchanged between the groups, or a direction of
+effect opposite to the sign of the ratio) were listed for an investigator's decision. No value was changed
+by the model.
+Of 92 such trials, 91 were read; 84 agreed with the extraction, none had assumed values exchanged between
+the groups, and 7 were listed for an investigator's decision. On review, 2 led to a correction: in one, two
+values held as assumed event rates were assumed group means of a continuous outcome and were removed (no
+ratio used them); in the other, the sample size calculation was on the change from baseline in a measure
+other than the one the extracted P value referred to, and the report named no primary outcome, so the
+outcome of the calculation was taken as primary, the ratio recalculated on the change from baseline and
+the P value replaced. The other 5 stand.
+
+**4. Category of the primary outcome, and change over time (10 December 2026)**
+
+The name that each extractor had given to the first primary outcome was coded into one of nine labels
+(ventilator-free days; other free-day outcomes; mortality; composite including death; duration of support
+or stay; clinical event; physiological or laboratory measure; score or patient-reported outcome; other),
+with an order of precedence, fixed before the coding. Names were coded without the reports by the two
+extractors and by a panel of nine models; where the two extractors' names for a report carried different
+labels, the adjudicating model read the report. For reporting, free-day outcomes are combined, and scores
+are combined with other outcomes. After the medians by category were seen, mortality, composites including
+death and free-day outcomes were also reported together as outcomes that include death; the median ratio
+was near zero in each of the three. Early stopping, its reasons and whether a rule or monitoring
+committee recommendation was behind it are described by the same grouping and by kind of stop (for benefit,
+harm or futility; for slow recruitment or funding only), and change over time in early stopping by the same
+logistic regression.
+
+**5. Reporting across more than one paper (10 to 12 December 2026)**
+
+The first report covers the comparison of assumed with observed treatment effects, enrolment against the planned
+number, and early stopping. The reporting of planning assumptions and whether a reader can repeat the sample-size
+calculation, trial characteristics with the PRECIS-2 ratings, and the flow of participants from screening to
+analysis will be reported separately. No median is reported for a category with fewer than 10 trials with an effect ratio.
+Change over time in the effect ratio is described by logistic regression on year of publication (odds
+ratio per 5 years) for reaching the assumed effect and for an effect below half of it.
+
+**6. Changes after internal review of the first report (10 December 2026)**
+
+Effect ratios are calculated for superiority trials only. Three non-inferiority trials that assumed a
+difference between the groups had a ratio in the earlier analysis and no longer have one: a margin is not
+an expected benefit.
+Where a report gave a difference in medians and the assumed effect was a difference in means (18 trials),
+the ratio stays in the main analysis; a sensitivity analysis leaves these trials out.
+Early stopping in platform trials. A platform has no fixed sample size. A platform comparison closed for
+benefit, harm or futility under a reported rule or monitoring committee recommendation is counted as
+complete, not as stopped early; a platform comparison stopped for slow recruitment, funding or another
+reason, or with no reported rule, is counted as stopped early. Sensitivity analyses count these closures as
+stops, apply the same rule to every adaptive design, and leave out COVID-19 reports.
+Scenario calculations. The number of positive trials expected under each scenario counts significant
+results favouring the intervention only. The calculation is repeated in individually randomized, two-arm
+parallel trials with a binary outcome that did not stop early. For mortality trials with event counts, the
+assumed and the observed absolute benefit are also reported in percentage points.
+Second reading of values that were not agreed. For every trial whose effect ratio rests on a value on which
+the two extractors had not agreed, or that only the panel had read, the values entering the ratio were
+extracted again without the earlier values by two models at a higher reasoning setting (GPT-6.2 through a
+subscription, for openly licensed reports only; Kimi K3.1 Pro through a zero-data-retention service, for
+all). Trials whose ratio differed under either reading were listed for an investigator's decision; no value
+was changed by a model.
+
+**7. Eligibility after reading the full text, and reports left out (12 December 2026)**
+
+After an independent audit of the extraction, nine included reports were excluded: five sub-studies that used the
+allocation of a parent trial, one analysis of a subset of a trial, one letter describing non-randomized cases, one
+study that applied its interventions in a fixed order and one commentary on a trial. Three more were excluded when
+the audit was extended: one companion report that reused the allocation of a trial reported elsewhere, and two whose
+participants were not shown to be in an intensive care unit when randomized. Thirteen eligible reports were left out
+of the analysis because the terms of reuse of the copy held could not be confirmed. The analysed sample is 645 of
+1,651 eligible reports. The extended audit also searched the openly licensed full texts of reports excluded at
+screening for trials in a critical care setting; nine reports were confirmed eligible by a blinded reading of the
+full text, as was a tenth whose screening label the audit had questioned from the abstract; the ten were extracted
+as the others were. They are not in the main analysis and are reported as a sensitivity analysis, because the search
+was selective. In the same audit the number randomized was defined as the number of participants assigned before any
+exclusion, read from the flow diagram where the text did not give it, and no comparison of assumed and observed
+values was made when the sample-size calculation and the primary analysis referred to different populations or units
+of analysis (two trials; reported as a sensitivity analysis).
+
+**8. Screen of extreme and inconsistent values (12 December 2026)**
+
+After the figures had been drawn, the final values were screened for extreme or inconsistent values: a number
+analysed above the size of the group, a reported P value far from the one implied by the event counts, an effect
+ratio whose sign disagreed with the direction of the result, effect ratios of 2 or more in either direction, observed
+control-group rates 30 percentage points or more from the assumed rate, enrolment at or above 140% or at or below 25%
+of the planned number, assumed relative reductions of 60% or more, and reports with more than two groups that
+contributed to a main estimate. Fifty-six reports were read again without the stored values (Claude Fable 5.2; Kimi
+K3.1 Pro through a zero-data-retention service for reports without an open licence). Of 59 readings, 45 agreed with
+the stored values; the rest were listed for an investigator's decision, and no value was changed by a model. By
+investigator decision, one effect ratio was taken from the reported hazard ratio in place of event counts that were
+not at the time point of the sample-size calculation; two reports left the comparison of enrolment with the planned
+number (an event-driven target, and an adaptive platform without a fixed target for the comparison reported); and one
+primary outcome that no extractor had named was categorised. The screen also showed that the first extraction had
+stored numbers randomized of 10,000 or more to four significant digits (7 reports); exact numbers are taken from the
+extraction described in item 9.
+
+**9. Additional extraction: flow of participants, recruitment, and the basis of the sample-size calculation (12
+December 2026)**
+
+The screen in item 8 and the earlier audits showed that the numbers randomized and analysed, read from the text
+alone, were the commonest source of wrong counts, and that flow diagrams, which had not been read, resolved them.
+Co-investigators also asked why screened patients were not randomized, in particular how often a treating clinician
+declined and how often administrative or logistic reasons were given. Two further prompts are therefore applied to
+all included reports and to the ten reports of item 7.
+
+Flow and recruitment. Read with the figures of the report attached as images (the figure files held for reports in
+structured format; for reports held as PDF, the pages that carry a flow diagram; reports held as author manuscripts
+have no figure files and are read from the text). The prompt records: whether a flow diagram was read; what was
+randomized (participants or clusters); the number assessed for eligibility and what it counts; the number meeting the
+eligibility criteria when printed; the number assessed but not randomized and its division by reason (not eligible;
+patient or surrogate declined; no surrogate available or consent could not be sought; treating clinician declined or
+judged the patient unsuitable; administrative or logistic reasons; enrolled in another study; other; no reason
+given), with whether each patient is counted under one reason only; the number randomized in total and per group, as
+assigned before any exclusion, and the number of clusters; participants excluded from every analysis after
+randomization; the number who started the assigned intervention, in total and per group; the groups compared for the
+first primary outcome, the number analysed in total and per group, and the analysis population; participants without
+an observed primary outcome and whether outcomes were imputed; the months in which recruitment started and ended;
+and the number of recruiting centres.
+
+Basis of the sample-size calculation. Read from the text with its back matter. The prompt records: the number the
+calculation required before any allowance for losses, whether an allowance was added and its size, and the
+recruitment target as first specified; whether the target was revised, the revised target and the reason; the number
+of events required when the calculation was event-driven; where the assumed effect came from (an earlier trial, pilot
+data, observational data, a meta-analysis, a difference described as clinically important, opinion, or no basis
+given) and whether a reference was cited; the same for the assumed control-group value; the planned allocation ratio;
+whether the statistical method and the software of the calculation were named; whether the calculation accounted for
+interim analyses; the intracluster correlation used in cluster designs; and where the protocol and the statistical
+analysis plan can be read.
+
+Extractors and adjudication. Claude Fable 5.2 and GPT 6.3 Astra read each openly licensed report independently.
+Columns on which they disagree are settled by Claude Opus 5.5, which receives the report, its figures and the two
+candidate values in random order under letters, without their sources, and may give a third value. Reports without
+an open licence are read only by models on zero-data-retention services. The thirteen reports left out under item 7
+are not read.
+
+Pilot. The prompts were piloted on 41 reports: 9 in which the screen of item 8 or an earlier audit had examined the
+numbers, 10 others with a number randomized decided by an investigator, and 22 drawn at random by format; none
+was in the verification sample. With the first version of the flow prompt the two extractors agreed on 91% of cells.
+The prompt was revised once (numbers always count participants, also in cluster trials; zero against not reported;
+imputation; the source of the number randomized; counts given per eligibility criterion are added up) and the
+pilot was repeated: 93% of cells agreed. One extractor gave the investigator-decided number randomized in all
+10 reports and the other in 9. For the prompt on the basis of the calculation, 93% of cells agreed. If the
+prompts are unchanged after the investigators' review, the pilot answers of the last version stand; otherwise every
+report is read with the final version.
+
+Use of the new values. Fixed before the full run. In the first report, the number randomized from this extraction
+(agreed by the two extractors or adjudicated) replaces the number from the earlier extraction in the comparison of
+enrolment with the planned number; the differences are listed and the earlier values are kept for comparison.
+Investigator decisions take precedence. The proportion of randomized participants who started the assigned
+intervention and the proportion analysed for the primary outcome are described. Reasons for not being randomized are
+described as proportions of patients assessed and, where each patient is counted under one reason, of patients
+eligible. The items on the basis of the calculation are descriptive and belong to the later report on whether a
+reader can repeat the calculation; protocols, analysis plans and registry entries are not read in this round.
+
+PRECIS-2 with results withheld. The nine PRECIS-2 domains (amendment 1, item 13) will be scored again by the two
+extractors from a copy of each report without its abstract, results and discussion, to see whether knowledge of the
+result influenced the earlier scores.
+
+The prompts are shared with the study materials.

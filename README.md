@@ -18,13 +18,22 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   exploratory figures (trends by year, type M error, distribution of z values), and further data
   items suggested by co-investigators (countries, disease area, intervention type, pilot work,
   how early stops were decided, and PRECIS-2 scores).
+  Amendment 2 (9 to 12 December 2026): the effect ratio reported for all trials in which it can be
+  calculated, values of the primary outcome in each group as a further source of the ratio, a check
+  of the direction of assumptions in trials with a significant result, categories of the primary
+  outcome and change over time, reporting across more than one paper, changes after internal review,
+  eligibility after reading the full text and reports left out, a screen of extreme and inconsistent
+  values, and a further extraction of the flow of participants (read with the flow diagram),
+  recruitment and the basis of the sample-size calculation.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
   texts: sample size and results (v0.6), governance and safety (v0.7), design and assumed effects
   (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1),
   design and matched planned and randomized numbers (v0.1), and trial characteristics and PRECIS-2
-  (v0.2).
+  (v0.2); under amendment 2, values of the primary outcome in each group (v0.1), flow of
+  participants and recruitment (v0.2, as piloted) and basis of the sample-size calculation (v0.1, as
+  piloted).
 - `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
   continuous effects, early stopping, number randomized, the planned-totals re-read, and posterior
@@ -42,6 +51,9 @@ at publication. Article text is not shared.
 - 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
 - 1.1.0 (9 December 2026): amendment 1, the three extraction prompts added under it, the check
   prompts, and the list of eligible reports.
+- Not yet in a release (12 December 2026): amendment 2 and extraction prompts 8 to 10. The check
+  prompts used under amendment 2 and the final versions of prompts 9 and 10 will be added with the
+  next release.
 
 ## Licence
 
