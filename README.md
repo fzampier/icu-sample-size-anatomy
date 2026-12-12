@@ -32,8 +32,8 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1),
   design and matched planned and randomized numbers (v0.1), and trial characteristics and PRECIS-2
   (v0.2); under amendment 2, values of the primary outcome in each group (v0.1), flow of
-  participants and recruitment (v0.3, as piloted) and basis of the sample-size calculation (v0.1, as
-  piloted).
+  participants and recruitment (v0.3), basis of the sample-size calculation (v0.1) and PRECIS-2 with
+  results withheld (v0.1).
 - `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
   continuous effects, early stopping, number randomized, the planned-totals re-read, and posterior
