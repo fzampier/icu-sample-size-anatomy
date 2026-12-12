@@ -228,7 +228,9 @@ number that an investigator had decided, or had confirmed against the text in th
 verification sample, was kept (53 reports; in 3 of them the new extraction differs, and these are listed for the
 investigator). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
 proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both
-versions are reported.
+versions are reported. Reasons for not being randomized are reported as the proportion of reports giving a count
+for each reason and, pooled over the reports that count each patient under one reason, as shares of the patients
+assessed but not randomized; these denominators replace those named above.
 
 PRECIS-2 with results withheld was scored on the 582 openly licensed reports held in structured format in which the
 methods could be separated; the title, abstract, results, discussion, tables and figures were removed. Its analysis
