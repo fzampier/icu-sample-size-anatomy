@@ -18,13 +18,13 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   exploratory figures (trends by year, type M error, distribution of z values), and further data
   items suggested by co-investigators (countries, disease area, intervention type, pilot work,
   how early stops were decided, and PRECIS-2 scores).
-  Amendment 2 (9 to 12 December 2026): the effect ratio reported for all trials in which it can be
+  Amendment 2 (9 to 13 December 2026): the effect ratio reported for all trials in which it can be
   calculated, values of the primary outcome in each group as a further source of the ratio, a check
   of the direction of assumptions in trials with a significant result, categories of the primary
   outcome and change over time, reporting across more than one paper, changes after internal review,
   eligibility after reading the full text and reports left out, a screen of extreme and inconsistent
-  values, and a further extraction of the flow of participants (read with the flow diagram),
-  recruitment and the basis of the sample-size calculation.
+  values, and a further extraction of the flow of participants (read with the figures of the
+  report where these were held), recruitment and the basis of the sample-size calculation.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
@@ -32,16 +32,19 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1),
   design and matched planned and randomized numbers (v0.1), and trial characteristics and PRECIS-2
   (v0.2); under amendment 2, values of the primary outcome in each group (v0.1), flow of
-  participants and recruitment (v0.3), basis of the sample-size calculation (v0.1) and PRECIS-2 with
-  results withheld (v0.1).
+  participants and recruitment (v0.3), basis of the sample-size calculation (v0.1) and PRECIS-2 scored
+  from the report without its results sections (v0.1).
 - `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
-  continuous effects, early stopping, number randomized, the planned-totals re-read, and posterior
-  probabilities in Bayesian trials). The first line of each file states what input followed the
+  continuous effects, early stopping, number randomized, the planned-totals re-read, posterior
+  probabilities in Bayesian trials and, under amendment 2, the direction of the assumptions in trials
+  with a significant result and the category of the primary outcome). The first line of each file states what input followed the
   instructions.
-- `reports/eligible_reports.csv`: the 1,663 eligible reports (PubMed ID, DOI, journal, year, registry
-  numbers, journal group), whether each was included (670) and, if not, why (no open-access full
-  text found, 981; full text not verifiable as the published or accepted version, 12).
+- `reports/eligible_reports.csv`: the 1,651 eligible reports (PubMed ID, DOI, journal, year, registry
+  numbers, journal group), whether each was included (645) and, if not, why (no open-access full
+  text found, 981; full text not verifiable as the published or accepted version, 12; full text held
+  but its terms of reuse could not be confirmed, 13). Twelve reports of the earlier list were excluded
+  after the full text was read (amendment 2, item 7).
 
 Each prompt is the exact text given to the models. Code, extracted data and results will be added
 at publication. Article text is not shared.
@@ -51,9 +54,8 @@ at publication. Article text is not shared.
 - 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
 - 1.1.0 (9 December 2026): amendment 1, the three extraction prompts added under it, the check
   prompts, and the list of eligible reports.
-- Not yet in a release (12 December 2026): amendment 2 and extraction prompts 8 to 10. The check
-  prompts used under amendment 2 and the final versions of prompts 9 and 10 will be added with the
-  next release.
+- 1.2.0 (13 December 2026): amendment 2, extraction prompts 8 to 11, check prompts 11 and 12, and the
+  list of eligible reports after the exclusions of amendment 2.
 
 ## Licence
 

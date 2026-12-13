@@ -307,7 +307,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 20298591,10.1186/cc8924,Crit Care,2010,ISRCTN03037804,critical care,yes,
 20426834,10.1186/cc8987,Crit Care,2010,NCT00882830,critical care,yes,
 20426859,10.1186/cc8989,Crit Care,2010,NCT01014299,critical care,yes,
-20633284,10.1186/cc9186,Crit Care,2010,NCT00742482,critical care,yes,
 20663207,10.1186/cc9203,Crit Care,2010,NCT01017107,critical care,yes,
 20701787,10.1186/cc9222,Crit Care,2010,NCT00673309,critical care,yes,
 20937093,10.1186/cc9286,Crit Care,2010,,critical care,yes,
@@ -337,7 +336,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 20196711,,Crit Care Resusc,2010,,critical care,no,no open-access full text found
 19756505,10.1007/s00134-009-1630-1,Intensive Care Med,2010,,critical care,no,no open-access full text found
 19921150,10.1007/s00134-009-1714-y,Intensive Care Med,2010,,critical care,yes,
-20165941,10.1007/s00134-010-1776-x,Intensive Care Med,2010,,critical care,yes,
 20232036,10.1007/s00134-010-1856-y,Intensive Care Med,2010,,critical care,no,no open-access full text found
 20232047,10.1007/s00134-010-1822-8,Intensive Care Med,2010,,critical care,no,no open-access full text found
 20237760,10.1007/s00134-010-1836-2,Intensive Care Med,2010,,critical care,no,no open-access full text found
@@ -381,11 +379,9 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 21680944,10.1164/rccm.201101-0035OC,Am J Respir Crit Care Med,2011,NCT00213499,critical care,no,no open-access full text found
 21719756,10.1164/rccm.201103-0555OC,Am J Respir Crit Care Med,2011,NCT01145443,critical care,no,no open-access full text found
 21836137,10.1164/rccm.201104-0630OC,Am J Respir Crit Care Med,2011,,critical care,no,no open-access full text found
-22044529,10.1186/2110-5820-1-44,Ann Intensive Care,2011,,critical care,yes,
 21403073,10.7326/0003-4819-154-6-201103150-00002,Ann Intern Med,2011,NCT00347321,general,no,no open-access full text found
 21296838,10.1136/bmj.d512,BMJ,2011,NCT00539539,general,yes,
 21415104,10.1136/bmj.d1542,BMJ,2011,ISRCTN87144826,general,no,no open-access full text found
-21724564,10.1136/bmj.d3795,BMJ,2011,ISRCTN86750102,general,yes,
 21330385,10.1378/chest.10-1905,Chest,2011,NCT00686257,critical care,no,no open-access full text found
 21960699,10.1378/chest.11-0525,Chest,2011,NCT01151579,critical care,no,no open-access full text found
 21255422,10.1186/cc9983,Crit Care,2011,,critical care,yes,
@@ -705,7 +701,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 25880172,10.1186/s13054-015-0784-1,Crit Care,2015,CHICTRTRC12001956,critical care,yes,
 25881975,10.1186/s13054-015-0822-z,Crit Care,2015,NCT01269112,critical care,yes,
 25936635,10.1186/s13054-015-0913-x,Crit Care,2015,,critical care,yes,
-26088759,10.1186/s13054-015-0968-8,Crit Care,2015,,critical care,yes,
 26130237,10.1186/s13054-015-0989-3,Crit Care,2015,NCT01948063,critical care,yes,
 26370687,10.1186/s13054-015-1043-1,Crit Care,2015,NCT01361230,critical care,yes,
 26373705,10.1186/s13054-015-1047-x,Crit Care,2015,NCT01607060,critical care,yes,
@@ -775,7 +770,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 26969168,10.1186/s13613-016-0123-y,Ann Intensive Care,2016,,critical care,yes,
 27033711,10.1186/s13613-016-0127-7,Ann Intensive Care,2016,NCT02683603,critical care,yes,
 27447788,10.1186/s13613-016-0169-x,Ann Intensive Care,2016,NCT01879488,critical care,yes,
-27577052,10.1186/s13613-016-0181-1,Ann Intensive Care,2016,,critical care,yes,
 27704488,10.1186/s13613-016-0200-2,Ann Intensive Care,2016,NCT01965821,critical care,yes,
 26728364,10.1186/s13054-015-1159-3,Crit Care,2016,DRKS00000371,critical care,yes,
 26728475,10.1186/s13054-015-1178-0,Crit Care,2016,NCT02473172,critical care,yes,
@@ -840,7 +834,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 27483065,10.1001/jama.2016.10485,JAMA,2016,ISRCTN20769191,general,yes,
 27695824,10.1001/jama.2016.14799,JAMA,2016,NCT00670254,general,no,no open-access full text found
 27706464,10.1001/jama.2016.14194,JAMA,2016,NCT01191489,general,no,no open-access full text found
-27706466,10.1001/jama.2016.11993,JAMA,2016,NCT01319643,general,yes,
+27706466,10.1001/jama.2016.11993,JAMA,2016,NCT01319643,general,no,"full text held, but its terms of reuse could not be confirmed"
 27706483,10.1001/jama.2016.14655,JAMA,2016,NCT01773876,general,yes,
 26628328,10.1016/S0140-6736(15)01027-2,Lancet,2016,2006-003445-17; ISRCTN05511098,general,no,no open-access full text found
 26916176,10.1016/S0140-6736(16)00202-6,Lancet,2016,NCT00623740,general,no,no open-access full text found
@@ -1035,7 +1029,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 29910040,10.1016/S0140-6736(18)31080-8,Lancet,2018,NCT02476253,general,no,no open-access full text found
 30032977,10.1016/S0140-6736(18)31553-8,Lancet,2018,NCT01838863,general,yes,
 29325753,10.1016/S2213-2600(18)30004-3,Lancet Respir Med,2018,NCT01455116,critical care,yes,
-29347874,10.1056/NEJMoa1705835,N Engl J Med,2018,NCT01448109,general,yes,
+29347874,10.1056/NEJMoa1705835,N Engl J Med,2018,NCT01448109,general,no,"full text held, but its terms of reuse could not be confirmed"
 29485925,10.1056/NEJMoa1711584,N Engl J Med,2018,NCT02444988; NCT02547779,general,yes,
 29490185,10.1056/NEJMoa1705716,N Engl J Med,2018,NCT00625209,general,no,no open-access full text found
 29791247,10.1056/NEJMoa1802637,N Engl J Med,2018,NCT01844492,general,no,no open-access full text found
@@ -1051,7 +1045,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 30997586,10.1186/s13613-019-0519-6,Ann Intensive Care,2019,,critical care,yes,
 31264073,10.1186/s13613-019-0553-4,Ann Intensive Care,2019,NCT01962116,critical care,yes,
 31591659,10.1186/s13613-019-0591-y,Ann Intensive Care,2019,,critical care,yes,
-31620921,10.1186/s13613-019-0594-8,Ann Intensive Care,2019,NCT03860129,critical care,yes,
 31797105,10.1186/s13613-019-0609-5,Ann Intensive Care,2019,NCT02655133,critical care,yes,
 31836913,10.1186/s13613-019-0611-y,Ann Intensive Care,2019,,critical care,yes,
 30690645,10.7326/M18-2335,Ann Intern Med,2019,NCT01751061,general,yes,
@@ -1112,7 +1105,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 31846014,10.1001/jama.2019.18254,JAMA,2019,NCT02000674,general,no,no open-access full text found
 30635141,10.1016/S0140-6736(18)32221-9,Lancet,2019,,general,yes,
 30455077,10.1016/S2213-2600(18)30418-1,Lancet Respir Med,2019,NCT02097641,critical care,yes,
-30898520,10.1016/S2213-2600(19)30048-7,Lancet Respir Med,2019,NCT02668458,critical care,yes,
+30898520,10.1016/S2213-2600(19)30048-7,Lancet Respir Med,2019,NCT02668458,critical care,no,"full text held, but its terms of reuse could not be confirmed"
 31399381,10.1016/S2213-2600(19)30138-9,Lancet Respir Med,2019,NCT02149589,critical care,no,no open-access full text found
 31585796,10.1016/S2213-2600(19)30246-2,Lancet Respir Med,2019,NCT03026777,critical care,yes,
 30387697,10.1056/NEJMoa1807320,N Engl J Med,2019,ISRCTN87736839,general,yes,
@@ -1141,7 +1134,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 32408883,10.1186/s13054-020-02923-5,Crit Care,2020,NCT01826890,critical care,yes,
 32448392,10.1186/s13054-020-02987-3,Crit Care,2020,ISRCTN98404761,critical care,yes,
 32487263,10.1186/s13054-020-02946-y,Crit Care,2020,NCT02987790,critical care,yes,
-32664996,10.1186/s13054-020-03130-y,Crit Care,2020,,critical care,yes,
 32698860,10.1186/s13054-020-03155-3,Crit Care,2020,NCT03176329,critical care,yes,
 32746877,10.1186/s13054-020-03198-6,Crit Care,2020,ACTRN12615001257550,critical care,yes,
 32762701,10.1186/s13054-020-03214-9,Crit Care,2020,,critical care,yes,
@@ -1185,7 +1177,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 32876697,10.1001/jama.2020.17022,JAMA,2020,NCT02735707,general,yes,
 32897344,10.1001/jama.2020.8958,JAMA,2020,NCT01990768,general,no,no open-access full text found
 33095849,10.1001/jama.2020.18618,JAMA,2020,NCT02669589,general,no,no open-access full text found
-33295981,10.1001/jama.2020.23517,JAMA,2020,NCT03167580,general,yes,
+33295981,10.1001/jama.2020.23517,JAMA,2020,NCT03167580,general,no,"full text held, but its terms of reuse could not be confirmed"
 32324238,10.1001/jamanetworkopen.2020.3482,JAMA Netw Open,2020,NCT02707523,general,yes,
 33052404,10.1001/jamanetworkopen.2020.20807,JAMA Netw Open,2020,NCT03694678,general,yes,
 33197396,10.1016/S0140-6736(20)32338-2,Lancet,2020,NCT03880565,general,yes,
@@ -1197,7 +1189,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 32068366,10.1056/NEJMoa1906759,N Engl J Med,2020,NCT01967680,general,no,no open-access full text found
 32160661,10.1056/NEJMoa1916431,N Engl J Med,2020,NCT02713451,general,no,no open-access full text found
 32668114,10.1056/NEJMoa2000741,N Engl J Med,2020,NCT02568722,general,no,no open-access full text found
-32905673,10.1056/NEJMoa2010834,N Engl J Med,2020,NCT02512744,general,yes,
+32905673,10.1056/NEJMoa2010834,N Engl J Med,2020,NCT02512744,general,no,"full text held, but its terms of reuse could not be confirmed"
 33252870,10.1056/NEJMoa2005333,N Engl J Med,2020,NCT03133572,general,no,no open-access full text found
 33382931,10.1056/NEJMoa2020248,N Engl J Med,2020,NCT01702805,general,yes,
 33794131,10.1164/rccm.202009-3561OC,Am J Respir Crit Care Med,2021,NCT03288311,critical care,no,no open-access full text found
@@ -1212,10 +1204,9 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 34636974,10.1186/s13613-021-00931-4,Ann Intensive Care,2021,NCT02862314,critical care,yes,
 34902089,10.1186/s13613-021-00962-x,Ann Intensive Care,2021,NCT03665311,critical care,yes,
 34952962,10.1186/s13613-021-00972-9,Ann Intensive Care,2021,NCT02875379,critical care,yes,
-33541338,10.1186/s12916-020-01896-0,BMC Med,2021,NCT02983513,general,yes,
 33197403,10.1016/j.chest.2020.10.079,Chest,2021,NCT03201263,critical care,yes,
 33676997,10.1016/j.chest.2021.02.064,Chest,2021,RBR-3x8nxn,critical care,no,no open-access full text found
-33727034,10.1016/j.chest.2021.03.007,Chest,2021,NCT02534974,critical care,yes,
+33727034,10.1016/j.chest.2021.03.007,Chest,2021,NCT02534974,critical care,no,"full text held, but its terms of reuse could not be confirmed"
 33852919,10.1016/j.chest.2021.03.062,Chest,2021,NCT02330432,critical care,no,no open-access full text found
 33472680,10.1186/s13054-020-03456-7,Crit Care,2021,,critical care,yes,
 33588893,10.1186/s13054-020-03430-3,Crit Care,2021,NCT02276690,critical care,yes,
@@ -1256,10 +1247,10 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 34032829,10.1001/jama.2021.5561,JAMA,2021,NCT03143751,general,no,no open-access full text found
 34342620,10.1001/jama.2021.10296,JAMA,2021,ISRCTN16998143,general,yes,
 34375394,10.1001/jama.2021.11684,JAMA,2021,NCT02875873,general,no,no open-access full text found
-34463696,10.1001/jama.2021.13011,JAMA,2021,NCT02321072,general,yes,
+34463696,10.1001/jama.2021.13011,JAMA,2021,NCT02321072,general,no,"full text held, but its terms of reuse could not be confirmed"
 34463700,10.1001/jama.2021.13374,JAMA,2021,NCT02654327,general,no,no open-access full text found
 34546300,10.1001/jama.2021.13355,JAMA,2021,NCT02462590,general,no,no open-access full text found
-34547081,10.1001/jama.2021.11444,JAMA,2021,NCT02875873,general,yes,
+34547081,10.1001/jama.2021.11444,JAMA,2021,NCT02875873,general,no,"full text held, but its terms of reuse could not be confirmed"
 34587236,10.1001/jama.2021.16628,JAMA,2021,NCT03640949,general,no,no open-access full text found
 34606578,10.1001/jama.2021.18178,JAMA,2021,NCT02735707,general,yes,
 34665203,10.1001/jama.2021.15703,JAMA,2021,NCT02011568,general,no,no open-access full text found
@@ -1302,7 +1293,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 35422002,10.1186/s13054-022-03970-w,Crit Care,2022,NCT04965844,critical care,yes,
 35505432,10.1186/s13054-022-03967-5,Crit Care,2022,NCT02528513,critical care,yes,
 35585614,10.1186/s13054-022-04005-0,Crit Care,2022,NCT04412356,critical care,yes,
-35614518,10.1186/s13054-022-04012-1,Crit Care,2022,NCT05295381,critical care,yes,
 35717241,10.1186/s13054-022-04055-4,Crit Care,2022,NCT03345992,critical care,yes,
 36057612,10.1186/s13054-022-04136-4,Crit Care,2022,,critical care,yes,
 36064438,10.1186/s13054-022-04098-7,Crit Care,2022,,critical care,yes,
@@ -1343,7 +1333,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 35103766,10.1001/jama.2021.24776,JAMA,2022,NCT02754193,general,no,no open-access full text found
 35191923,10.1001/jama.2022.1025,JAMA,2022,NCT01511666,general,no,no open-access full text found
 35258533,10.1001/jama.2022.1738,JAMA,2022,NCT02837497,general,no,no open-access full text found
-35315874,10.1001/jama.2022.2910,JAMA,2022,NCT02735707,general,yes,
+35315874,10.1001/jama.2022.2910,JAMA,2022,NCT02735707,general,no,"full text held, but its terms of reuse could not be confirmed"
 35390113,10.1001/jama.2022.3367,JAMA,2022,ISRCTN60048867,general,no,no open-access full text found
 35506515,10.1001/jama.2022.4798,JAMA,2022,NCT02377167,general,no,no open-access full text found
 35569448,10.1001/jama.2022.7993,JAMA,2022,NCT04350723,general,no,no open-access full text found
@@ -1383,7 +1373,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 36378814,10.1164/rccm.202204-0629OC,Am J Respir Crit Care Med,2023,NCT04241861,critical care,no,no open-access full text found
 36996413,10.1164/rccm.202209-1763OC,Am J Respir Crit Care Med,2023,NCT03863470,critical care,no,no open-access full text found
 37053464,10.1164/rccm.202208-1583LE,Am J Respir Crit Care Med,2023,,critical care,no,no open-access full text found
-37154608,10.1164/rccm.202302-0297OC,Am J Respir Crit Care Med,2023,NCT03042143,critical care,yes,
+37154608,10.1164/rccm.202302-0297OC,Am J Respir Crit Care Med,2023,NCT03042143,critical care,no,"full text held, but its terms of reuse could not be confirmed"
 37364280,10.1164/rccm.202301-0034OC,Am J Respir Crit Care Med,2023,NCT03550794,critical care,no,no open-access full text found
 37552556,10.1164/rccm.202303-0560OC,Am J Respir Crit Care Med,2023,NTR7376,critical care,yes,
 37774011,10.1164/rccm.202304-0637OC,Am J Respir Crit Care Med,2023,,critical care,yes,
@@ -1400,7 +1390,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 36650593,10.1186/s13054-023-04315-x,Crit Care,2023,NCT03793842,critical care,yes,
 36691082,10.1186/s13054-023-04323-x,Crit Care,2023,NCT03523039,critical care,yes,
 36810101,10.1186/s13054-023-04357-1,Crit Care,2023,NCT02765009,critical care,yes,
-36823636,10.1186/s13054-023-04376-y,Crit Care,2023,,critical care,yes,
 36915146,10.1186/s13054-023-04397-7,Crit Care,2023,NCT04446871,critical care,yes,
 36941683,10.1186/s13054-023-04383-z,Crit Care,2023,NCT03278769,critical care,yes,
 37072854,10.1186/s13054-023-04441-6,Crit Care,2023,,critical care,yes,
@@ -1410,7 +1399,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 37296432,10.1186/s13054-023-04479-6,Crit Care,2023,NCT01322048,critical care,yes,
 37344845,10.1186/s13054-023-04531-5,Crit Care,2023,,critical care,yes,
 37438759,10.1186/s13054-023-04568-6,Crit Care,2023,NCT03284892,critical care,yes,
-37592288,10.1186/s13054-023-04600-9,Crit Care,2023,NCT03095300,critical care,yes,
 37641136,10.1186/s13054-023-04616-1,Crit Care,2023,NCT04618042,critical care,yes,
 37649092,10.1186/s13054-023-04597-1,Crit Care,2023,NCT04171024,critical care,yes,
 37742018,10.1186/s13054-023-04635-y,Crit Care,2023,,critical care,yes,
@@ -1438,7 +1426,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 36640476,10.1016/j.jcrc.2022.154251,J Crit Care,2023,,critical care,no,no open-access full text found
 36680884,10.1016/j.jcrc.2022.154250,J Crit Care,2023,NCT04414891,critical care,no,no open-access full text found
 37116228,10.1016/j.jcrc.2023.154294,J Crit Care,2023,NCT03237728,critical care,no,no open-access full text found
-37267804,10.1016/j.jcrc.2023.154330,J Crit Care,2023,NCT02361528,critical care,yes,
+37267804,10.1016/j.jcrc.2023.154330,J Crit Care,2023,NCT02361528,critical care,no,"full text held, but its terms of reuse could not be confirmed"
 37478532,10.1016/j.jcrc.2023.154369,J Crit Care,2023,ACTRN12617001392358,critical care,no,no open-access full text found
 36942533,10.1001/jama.2023.4080,JAMA,2023,NCT03218722,general,no,no open-access full text found
 37326473,10.1001/jama.2023.10598,JAMA,2023,NCT03452839,general,yes,
@@ -1470,7 +1458,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 36342119,10.1056/NEJMoa2212528,N Engl J Med,2023,NCT03141099,general,yes,
 36477458,10.1056/NEJMoa2207418,N Engl J Med,2023,NCT02884219; 2017-001376-28,general,no,no open-access full text found
 36688507,10.1056/NEJMoa2212663,N Engl J Med,2023,NCT03434028,general,yes,
-36720132,10.1056/NEJMoa2204511,N Engl J Med,2023,NCT03101787,general,yes,
+36720132,10.1056/NEJMoa2204511,N Engl J Med,2023,NCT03101787,general,no,"full text held, but its terms of reuse could not be confirmed"
 36724328,10.1056/NEJMoa2118265,N Engl J Med,2023,NCT02525510,general,no,no open-access full text found
 36942789,10.1056/NEJMoa2215145,N Engl J Med,2023,NCT02517489,general,no,no open-access full text found
 37075142,10.1056/NEJMoa2207554,N Engl J Med,2023,NCT03770741,general,yes,
@@ -1550,7 +1538,7 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 39018071,10.1001/jamanetworkopen.2024.21896,JAMA Netw Open,2024,NCT02835612,general,yes,
 39259541,10.1001/jamanetworkopen.2024.32444,JAMA Netw Open,2024,NCT04123444,general,yes,
 39671198,10.1001/jamanetworkopen.2024.50476,JAMA Netw Open,2024,NCT02671305,general,yes,
-38048787,10.1016/S0140-6736(23)01968-2,Lancet,2024,ISRCTN92103439,general,yes,
+38048787,10.1016/S0140-6736(23)01968-2,Lancet,2024,ISRCTN92103439,general,no,"full text held, but its terms of reuse could not be confirmed"
 38262430,10.1016/S0140-6736(23)02465-0,Lancet,2024,,general,yes,
 39153816,10.1016/S0140-6736(24)01304-7,Lancet,2024,NCT04633421,general,yes,
 38262428,10.1016/S2213-2600(23)00471-X,Lancet Respir Med,2024,NCT02265406,critical care,no,no open-access full text found

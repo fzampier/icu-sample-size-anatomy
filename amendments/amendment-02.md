@@ -1,7 +1,7 @@
 # Amendment 2 to the protocol
 
 *Sample size assumptions and their realization in critical care randomized trials. Registered protocol:
-doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 12 December 2026. Amendment 1
+doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 13 December 2026. Amendment 1
 is unchanged.*
 
 **1. Main analysis of the effect ratio.** The ratio of the observed to the assumed effect is reported for
@@ -149,7 +149,7 @@ primary outcome that no extractor had named was categorised. The screen also sho
 stored numbers randomized of 10,000 or more to four significant digits (7 reports); exact numbers are taken from the
 extraction described in item 9.
 
-**9. Additional extraction: flow of participants, recruitment, and the basis of the sample-size calculation (12
+**9. Additional extraction: flow of participants, recruitment, and the basis of the sample-size calculation (12 to 13
 December 2026)**
 
 The screen in item 8 and the earlier audits showed that the numbers randomized and analysed, read from the text
@@ -226,9 +226,9 @@ cells of the flow prompt and 94% of those on the basis of the calculation; the c
 were not compared. A flow diagram was identified among the figure images supplied in 411 of the 645 included
 reports; whether a given image was used cannot be verified. The run ended on 13 December (UTC).
 
-Number randomized in the first report. The number from this extraction replaced the earlier one in 43 reports (in 6 there had been no earlier number). A
+Number randomized in the first report. The number from this extraction replaced the earlier one in 42 reports (in 6 there had been no earlier number). A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
-verification sample, was kept (53 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
+verification sample, was kept (54 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator; in 1 the investigator adopted the number of this extraction, also for the comparison of enrolment). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
 proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both
 versions are reported. Reasons for not being randomized are reported as the proportion of reports giving a count
 for each reason and, pooled over the reports that count each patient under one reason and whose reasons add up to the number not randomized, as shares of the patients assessed but not randomized; these denominators replace those named above. The description of participant flow uses the numbers of this extraction throughout, also where the analysis kept another number randomized.
