@@ -225,9 +225,9 @@ cells of the flow prompt and 94% of those on the basis of the calculation; the c
 were not compared. A flow diagram was identified among the figure images supplied in 411 of the 645 included
 reports; whether a given image was used cannot be verified. 
 
-Number randomized in the first report. The number from this extraction replaced the earlier one in 42 reports (in 6 there had been no earlier number). A
+Number randomized in the first report. The number from this extraction replaced the earlier one in 41 reports (in 6 there had been no earlier number). A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
-verification sample, was kept (54 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator; in 1 the investigator adopted the number of this extraction, also for the comparison of enrolment). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
+verification sample, was kept (55 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator; in 2 the investigator adopted the number of this extraction, in one of them with enrolment compared within the cluster-periods of the primary comparison, for which the target was set). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
 proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both
 versions are reported. Reasons for not being randomized are reported as the proportion of reports giving a count
 for each reason and, pooled over the reports that count each patient under one reason and whose reasons add up to the number not randomized, as shares of the patients assessed but not randomized; these denominators replace those named above. The description of participant flow uses the numbers of this extraction throughout, also where the analysis kept another number randomized.
