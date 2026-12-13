@@ -158,10 +158,9 @@ Co-investigators also asked why screened patients were not randomized, in partic
 declined and how often administrative or logistic reasons were given. Two further prompts are therefore applied to
 all included reports and to the ten reports of item 7.
 
-Flow and recruitment. Read with the figures of the report attached as images (the figure files held for reports in
-structured format; for reports held as PDF, the pages that carry a flow diagram; reports held as author manuscripts
+Flow and recruitment. Read with the figures of the report attached as images (up to eight of the figure files held for reports in structured format; for reports held as PDF, up to three pages selected as likely to carry a flow diagram; reports held as author manuscripts
 have no figure files and are read from the text). The prompt records: whether a flow diagram was read; what was
-randomized (participants or clusters); the number assessed for eligibility and what it counts; the number meeting the
+randomized (participants, clusters or other units); the number assessed for eligibility and what it counts; the number meeting the
 eligibility criteria when printed; the number assessed but not randomized and its division by reason (not eligible;
 patient or surrogate declined; no surrogate available or consent could not be sought; treating clinician declined or
 judged the patient unsuitable; administrative or logistic reasons; enrolled in another study; other; no reason
@@ -190,7 +189,7 @@ are not read.
 
 Pilot. The prompts were piloted on 41 reports: 9 in which the screen of item 8 or an earlier audit had examined the
 numbers, 10 others with a number randomized decided by an investigator, and 22 drawn at random by format; none
-was in the verification sample. With the first version of the flow prompt the two extractors agreed on 91% of cells.
+was in the verification sample. With the first version of the flow prompt the two extractors agreed on 92% of cells.
 The prompt was revised twice (numbers always count participants, also in cluster trials, or the units randomized
 when these were neither participants nor clusters; zero against not reported; imputation; the source of the number
 randomized; counts given per eligibility criterion are added up) and the pilot was repeated each time: 93% and then
@@ -209,32 +208,36 @@ decision and nothing is replaced automatically. Investigator decisions take prec
 intervention and the proportion analysed for the primary outcome are described. Reasons for not being randomized are
 described as proportions of patients assessed and, where each patient is counted under one reason, of patients
 eligible. The items on the basis of the calculation are descriptive and belong to the later report on whether a
-reader can repeat the calculation; protocols, analysis plans and registry entries are not read in this round.
+reader can repeat the calculation; no protocol, analysis plan or registry entry is sought or read separately in this round (supplementary files held with a report are part of its text, and some contain a protocol or an analysis plan).
 
 PRECIS-2 with results withheld. The nine PRECIS-2 domains (amendment 1, item 13) will be scored again by the two
 extractors from a copy of each report without its abstract, results and discussion, to see whether knowledge of the
 result influenced the earlier scores.
 
 Full run (12 December 2026). The prompts were unchanged after the pilot, and the pilot answers of the last version
-stand. The 592 openly licensed reports were read by Claude Fable 5.2 and GPT 6.3 Astra and every column on which
-they disagreed was settled by Claude Opus 5.5. The 63 reports without an open licence were read by Kimi K3.1 Pro
-and GPT-6.1 through zero-data-retention services, with the figures; columns on which these two disagreed were
-settled in the same way by Claude Sonnet 5.5 on such a service (for one report, without two supplementary files too
-long for its input). Across all reports the two extractors agreed on 93% of the
-cells of the flow prompt and 94% of those on the basis of the calculation. A flow diagram was read as an image in
-422 of the 645 included reports.
+stand. Of the 655 reports (the 645 included and the ten of item 7), the 592 that the study's licence rule allows on
+subscription accounts were read by Claude Fable 5.2 and GPT 6.3 Astra, and every compared column on which they
+disagreed was settled by Claude Opus 5.5. The other 63 were read by Kimi K3.1 Pro and GPT-6.1 through
+zero-data-retention services, with the figures; columns on which these two disagreed were settled in the same way
+by Claude Sonnet 5.5 on such a service (for one report, without two supplementary files too long for its input; a
+column it answered twice with different values was put to it again). The prompt on the basis of the calculation
+was read from the text alone, also at adjudication. Across the 655 reports the two extractors agreed on 93% of the
+cells of the flow prompt and 94% of those on the basis of the calculation; the columns holding supporting quotations
+were not compared. A flow diagram was identified among the figure images supplied in 411 of the 645 included
+reports; whether a given image was used cannot be verified. The run ended on 13 December (UTC).
 
-Number randomized in the first report. The number from this extraction replaced the earlier one in 43 reports. A
+Number randomized in the first report. The number from this extraction replaced the earlier one in 43 reports (in 6 there had been no earlier number). A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
-verification sample, was kept (53 reports; in 3 of them the new extraction differs, and these are listed for the
-investigator). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
+verification sample, was kept (53 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
 proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both
 versions are reported. Reasons for not being randomized are reported as the proportion of reports giving a count
-for each reason and, pooled over the reports that count each patient under one reason, as shares of the patients
-assessed but not randomized; these denominators replace those named above.
+for each reason and, pooled over the reports that count each patient under one reason and whose reasons add up to the number not randomized, as shares of the patients assessed but not randomized; these denominators replace those named above. The description of participant flow uses the numbers of this extraction throughout, also where the analysis kept another number randomized.
 
-PRECIS-2 with results withheld was scored on the 582 openly licensed reports held in structured format in which the
-methods could be separated; the title, abstract, results, discussion, tables and figures were removed. Its analysis
-belongs to the later report on trial characteristics.
+PRECIS-2 was scored again on the 582 reports allowed on subscription accounts, held in structured format, in which
+the methods could be separated; the title, abstract, results, discussion, tables and figures were removed by their
+headings, which does not guarantee that no result remained in the text kept. This prompt was not part of the pilot
+and its values were not adjudicated. The extractors and the way two readings are combined differ from the earlier
+round, so a difference between the two sets of scores cannot be attributed to the results being withheld. Its
+analysis belongs to the later report on trial characteristics.
 
 The prompts are shared with the study materials.
