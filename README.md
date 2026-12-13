@@ -18,7 +18,7 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   exploratory figures (trends by year, type M error, distribution of z values), and further data
   items suggested by co-investigators (countries, disease area, intervention type, pilot work,
   how early stops were decided, and PRECIS-2 scores).
-  Amendment 2 (9 to 13 December 2026): the effect ratio reported for all trials in which it can be
+  Amendment 2 (9 to 12 December 2026): the effect ratio reported for all trials in which it can be
   calculated, values of the primary outcome in each group as a further source of the ratio, a check
   of the direction of assumptions in trials with a significant result, categories of the primary
   outcome and change over time, reporting across more than one paper, changes after internal review,
@@ -54,7 +54,7 @@ at publication. Article text is not shared.
 - 1.0.0 (27 November 2026): registered protocol and the screening and extraction prompts.
 - 1.1.0 (9 December 2026): amendment 1, the three extraction prompts added under it, the check
   prompts, and the list of eligible reports.
-- 1.2.0 (13 December 2026): amendment 2, extraction prompts 8 to 11, check prompts 11 and 12, and the
+- 1.2.0 (12 December 2026): amendment 2, extraction prompts 8 to 11, check prompts 11 and 12, and the
   list of eligible reports after the exclusions of amendment 2.
 
 ## Licence

@@ -1,7 +1,7 @@
 # Amendment 2 to the protocol
 
 *Sample size assumptions and their realization in critical care randomized trials. Registered protocol:
-doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 13 December 2026. Amendment 1
+doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 12 December 2026. Amendment 1
 is unchanged.*
 
 **1. Main analysis of the effect ratio.** The ratio of the observed to the assumed effect is reported for
@@ -149,8 +149,7 @@ primary outcome that no extractor had named was categorised. The screen also sho
 stored numbers randomized of 10,000 or more to four significant digits (7 reports); exact numbers are taken from the
 extraction described in item 9.
 
-**9. Additional extraction: flow of participants, recruitment, and the basis of the sample-size calculation (12 to 13
-December 2026)**
+**9. Additional extraction: flow of participants, recruitment, and the basis of the sample-size calculation (12 December 2026)**
 
 The screen in item 8 and the earlier audits showed that the numbers randomized and analysed, read from the text
 alone, were the commonest source of wrong counts, and that flow diagrams, which had not been read, resolved them.
@@ -224,7 +223,7 @@ column it answered twice with different values was put to it again). The prompt 
 was read from the text alone, also at adjudication. Across the 655 reports the two extractors agreed on 93% of the
 cells of the flow prompt and 94% of those on the basis of the calculation; the columns holding supporting quotations
 were not compared. A flow diagram was identified among the figure images supplied in 411 of the 645 included
-reports; whether a given image was used cannot be verified. The run ended on 13 December (UTC).
+reports; whether a given image was used cannot be verified. 
 
 Number randomized in the first report. The number from this extraction replaced the earlier one in 42 reports (in 6 there had been no earlier number). A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
