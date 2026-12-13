@@ -218,12 +218,13 @@ result influenced the earlier scores.
 Full run (12 December 2026). The prompts were unchanged after the pilot, and the pilot answers of the last version
 stand. The 592 openly licensed reports were read by Claude Fable 5.2 and GPT 6.3 Astra and every column on which
 they disagreed was settled by Claude Opus 5.5. The 63 reports without an open licence were read by Kimi K3.1 Pro
-and GPT-6.1 through zero-data-retention services, with the figures; columns on which these two disagree are missing
-until a third model on such a service has settled them. Across all reports the two extractors agreed on 93% of the
+and GPT-6.1 through zero-data-retention services, with the figures; columns on which these two disagreed were
+settled in the same way by Claude Sonnet 5.5 on such a service (for one report, without two supplementary files too
+long for its input). Across all reports the two extractors agreed on 93% of the
 cells of the flow prompt and 94% of those on the basis of the calculation. A flow diagram was read as an image in
-411 of the 645 included reports.
+422 of the 645 included reports.
 
-Number randomized in the first report. The number from this extraction replaced the earlier one in 42 reports. A
+Number randomized in the first report. The number from this extraction replaced the earlier one in 43 reports. A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
 verification sample, was kept (53 reports; in 3 of them the new extraction differs, and these are listed for the
 investigator). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
