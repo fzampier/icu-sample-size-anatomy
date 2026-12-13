@@ -1,7 +1,7 @@
 # Amendment 2 to the protocol
 
 *Sample size assumptions and their realization in critical care randomized trials. Registered protocol:
-doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 12 December 2026. Amendment 1
+doi:10.17605/OSF.IO/7YNBT (version 1, 26 November 2026). Amendment dated 9 to 12 December 2026; wording revised 13 December 2026 (last paragraph). Amendment 1
 is unchanged.*
 
 **1. Main analysis of the effect ratio.** The ratio of the observed to the assumed effect is reported for
@@ -87,8 +87,7 @@ logistic regression.
 
 The first report covers the comparison of assumed with observed treatment effects, enrolment against the planned
 number, and early stopping. The reporting of planning assumptions and whether a reader can repeat the sample-size
-calculation, trial characteristics with the PRECIS-2 ratings, and the flow of participants from screening to
-analysis will be reported separately. No median is reported for a category with fewer than 10 trials with an effect ratio.
+calculation, trial characteristics with the PRECIS-2 ratings, and the flow of participants from screening to analysis will be reported separately; the first report carries only a descriptive summary of participant flow in its supplement (item 9). No median is reported for a category with fewer than 10 trials with an effect ratio.
 Change over time in the effect ratio is described by logistic regression on year of publication (odds
 ratio per 5 years) for reaching the assumed effect and for an effect below half of it.
 
@@ -97,7 +96,7 @@ ratio per 5 years) for reaching the assumed effect and for an effect below half 
 Effect ratios are calculated for superiority trials only. Three non-inferiority trials that assumed a
 difference between the groups had a ratio in the earlier analysis and no longer have one: a margin is not
 an expected benefit.
-Where a report gave a difference in medians and the assumed effect was a difference in means (18 trials),
+Where a report gave a difference in medians and the assumed effect was a difference in means (18 trials when this was written; 17 in the final analysis),
 the ratio stays in the main analysis; a sensitivity analysis leaves these trials out.
 Early stopping in platform trials. A platform has no fixed sample size. A platform comparison closed for
 benefit, harm or futility under a reported rule or monitoring committee recommendation is counted as
@@ -111,7 +110,7 @@ assumed and the observed absolute benefit are also reported in percentage points
 Second reading of values that were not agreed. For every trial whose effect ratio rests on a value on which
 the two extractors had not agreed, or that only the panel had read, the values entering the ratio were
 extracted again without the earlier values by two models at a higher reasoning setting (GPT-6.2 through a
-subscription, for openly licensed reports only; Kimi K3.1 Pro through a zero-data-retention service, for
+subscription, only for reports whose terms of use allowed it; Kimi K3.1 Pro through a zero-data-retention service, for
 all). Trials whose ratio differed under either reading were listed for an investigator's decision; no value
 was changed by a model.
 
@@ -123,10 +122,8 @@ study that applied its interventions in a fixed order and one commentary on a tr
 the audit was extended: one companion report that reused the allocation of a trial reported elsewhere, and two whose
 participants were not shown to be in an intensive care unit when randomized. Thirteen eligible reports were left out
 of the analysis because the terms of reuse of the copy held could not be confirmed. The analysed sample is 645 of
-1,651 eligible reports. The extended audit also searched the openly licensed full texts of reports excluded at
-screening for trials in a critical care setting; nine reports were confirmed eligible by a blinded reading of the
-full text, as was a tenth whose screening label the audit had questioned from the abstract; the ten were extracted
-as the others were. They are not in the main analysis and are reported as a sensitivity analysis, because the search
+1,651 eligible reports. The extended audit also searched the full texts of reports excluded at screening, where their terms of use allowed it, for trials in a critical care setting; nine reports were confirmed eligible by a blinded reading of the
+full text, as was a tenth whose screening label the audit had questioned from the abstract; the ten were extracted as the others were, except that disagreements between the two extractors went directly to the adjudicating model. They are not in the main analysis and are reported as a sensitivity analysis, because the search
 was selective. In the same audit the number randomized was defined as the number of participants assigned before any
 exclusion, read from the flow diagram where the text did not give it, and no comparison of assumed and observed
 values was made when the sample-size calculation and the primary analysis referred to different populations or units
@@ -140,7 +137,7 @@ ratio whose sign disagreed with the direction of the result, effect ratios of 2 
 control-group rates 30 percentage points or more from the assumed rate, enrolment at or above 140% or at or below 25%
 of the planned number, assumed relative reductions of 60% or more, and reports with more than two groups that
 contributed to a main estimate. Fifty-six reports were read again without the stored values (Claude Fable 5.2; Kimi
-K3.1 Pro through a zero-data-retention service for reports without an open licence). Of 59 readings, 45 agreed with
+K3.1 Pro through a zero-data-retention service for reports whose terms of use did not allow subscription accounts). Of 59 readings, 45 agreed with
 the stored values; the rest were listed for an investigator's decision, and no value was changed by a model. By
 investigator decision, one effect ratio was taken from the reported hazard ratio in place of event counts that were
 not at the time point of the sample-size calculation; two reports left the comparison of enrolment with the planned
@@ -180,10 +177,9 @@ whether the statistical method and the software of the calculation were named; w
 interim analyses; the intracluster correlation used in cluster designs; and where the protocol and the statistical
 analysis plan can be read.
 
-Extractors and adjudication. Claude Fable 5.2 and GPT 6.3 Astra read each openly licensed report independently.
+Extractors and adjudication. Claude Fable 5.2 and GPT 6.3 Astra read independently each report whose terms of use allow subscription accounts.
 Columns on which they disagree are settled by Claude Opus 5.5, which receives the report, its figures and the two
-candidate values in random order under letters, without their sources, and may give a third value. Reports without
-an open licence are read only by models on zero-data-retention services. The thirteen reports left out under item 7
+candidate values in random order under letters, without their sources, and may give a third value. The other reports are read only by models on zero-data-retention services. The thirteen reports left out under item 7
 are not read.
 
 Pilot. The prompts were piloted on 41 reports: 9 in which the screen of item 8 or an earlier audit had examined the
@@ -213,30 +209,25 @@ PRECIS-2 with results withheld. The nine PRECIS-2 domains (amendment 1, item 13)
 extractors from a copy of each report without its abstract, results and discussion, to see whether knowledge of the
 result influenced the earlier scores.
 
-Full run (12 December 2026). The prompts were unchanged after the pilot, and the pilot answers of the last version
-stand. Of the 655 reports (the 645 included and the ten of item 7), the 592 that the study's licence rule allows on
+Full run (12 December 2026). The extraction prompts were unchanged after the pilot, and the pilot answers of the last version stand. Of the 655 reports (the 645 included and the ten of item 7), the 592 that the study's licence rule allows on
 subscription accounts were read by Claude Fable 5.2 and GPT 6.3 Astra, and every compared column on which they
 disagreed was settled by Claude Opus 5.5. The other 63 were read by Kimi K3.1 Pro and GPT-6.1 through
-zero-data-retention services, with the figures; columns on which these two disagreed were settled in the same way
-by Claude Sonnet 5.5 on such a service (for one report, without two supplementary files too long for its input; a
-column it answered twice with different values was put to it again). The prompt on the basis of the calculation
+zero-data-retention services, with the figures where any were held (29 of the 63 reports; 480 of the 592); columns on which these two disagreed were settled in the same way
+by Claude Sonnet 5.5 on such a service (for one report, without two supplementary files too long for its input). Ten values in seven of these reports, which the adjudicator had answered twice with different values, were put to it again, the last with one sentence added to its instruction (given with the prompts). The prompt on the basis of the calculation
 was read from the text alone, also at adjudication. Across the 655 reports the two extractors agreed on 93% of the
 cells of the flow prompt and 94% of those on the basis of the calculation; the columns holding supporting quotations
-were not compared. A flow diagram was identified among the figure images supplied in 411 of the 645 included
-reports; whether a given image was used cannot be verified. 
+were not compared. A flow diagram was coded as an image, with images supplied, in 411 of the 645 included reports; whether a given image was used cannot be verified. 
 
-Number randomized in the first report. The number from this extraction replaced the earlier one in 41 reports (in 6 there had been no earlier number). A
+Number randomized in the first report. Among the 645 included reports, the number from this extraction replaced the earlier one in 41 (in 6 there had been no earlier number). A
 number that an investigator had decided, or had confirmed against the text in the check of 20 reports of the
 verification sample, was kept (55 reports; in 3 of them the new extraction gives a different number, and these are listed for the investigator; in 2 the investigator adopted the number of this extraction, in one of them with enrolment compared within the cluster-periods of the primary comparison, for which the target was set). For enrolment compared on design-matched numbers the matched number was kept, as stated above. The
-proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both
-versions are reported. Reasons for not being randomized are reported as the proportion of reports giving a count
-for each reason and, pooled over the reports that count each patient under one reason and whose reasons add up to the number not randomized, as shares of the patients assessed but not randomized; these denominators replace those named above. The description of participant flow uses the numbers of this extraction throughout, also where the analysis kept another number randomized.
+proportions of trials below 90% and above 110% of the planned number changed by no more than one trial; both versions are reported, the earlier one with the investigator's decisions and the matched numbers kept. Reasons for not being randomized are reported as the proportion of reports giving a count above zero for each reason, among the 482 reports with at least one patient not randomized, and, summed over the 374 reports that count each patient under one reason and whose reasons add up to the number not randomized, as shares of the counts reported, which are not a number of distinct patients; these denominators replace those named above. The description of participant flow uses the numbers of this extraction throughout, also where the analysis kept another number randomized.
 
-PRECIS-2 was scored again on the 582 reports allowed on subscription accounts, held in structured format, in which
-the methods could be separated; the title, abstract, results, discussion, tables and figures were removed by their
-headings, which does not guarantee that no result remained in the text kept. This prompt was not part of the pilot
+PRECIS-2 was scored again on 582 reports (572 of the 645 included and the ten of item 7) allowed on subscription accounts, held in structured format, in which the methods could be separated; the extractors were given the introduction and methods sections, selected by their headings or section types, without the title, abstract, tables and figures, which does not guarantee that no result remained in the text kept. This prompt was not part of the pilot
 and its values were not adjudicated. The extractors and the way two readings are combined differ from the earlier
 round, so a difference between the two sets of scores cannot be attributed to the results being withheld. Its
 analysis belongs to the later report on trial characteristics.
 
 The prompts are shared with the study materials.
+
+Revisions to this text. In item 9, three sentences of the plan (the limits on figure images, the units counted, and that no document is sought beyond those held with the report) were corrected on 12 December 2026, after the run, to state what the prompts and the program fixed before the run already did; they are clarifications made afterwards, not earlier decisions. On 13 December 2026 the words "openly licensed" in items 6 to 9 were replaced by the rule actually applied, namely whether the terms of use of the copy held allowed reading on subscription accounts (Creative Commons licences, PubMed Central author manuscripts, publishers' grants of reuse and the PubMed Central open-access subset), and the account of the full run was made more specific; no rule or result changed.

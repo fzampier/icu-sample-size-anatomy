@@ -46,7 +46,7 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   but its terms of reuse could not be confirmed, 13). Twelve reports of the earlier list were excluded
   after the full text was read (amendment 2, item 7).
 
-Each prompt is the exact text given to the models. Code, extracted data and results will be added
+Each prompt is the instruction given to the models, as a template: the text of the report, the names of its files or images, and the wording a given model's interface needs around them were added at each call. Code, extracted data and results will be added
 at publication. Article text is not shared.
 
 ## Versions
