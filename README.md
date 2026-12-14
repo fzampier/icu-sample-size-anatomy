@@ -25,6 +25,8 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   eligibility after reading the full text and reports left out, a screen of extreme and inconsistent
   values, and a further extraction of the flow of participants (read with the figures of the
   report where these were held), recruitment and the basis of the sample-size calculation.
+- `amendments/clarification-search-queries.md` (13 December 2026): the two PubMed queries in full for each
+  journal group; in the registration form the second query shows empty parentheses in place of the journal terms.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
