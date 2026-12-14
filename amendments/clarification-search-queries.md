@@ -28,4 +28,5 @@ journal at a time, which returns the same records as the combined query.
 
    `("Crit Care Med"[ta] OR "Am J Respir Crit Care Med"[ta] OR "Intensive Care Med"[ta] OR "Chest"[ta] OR "Crit Care"[ta] OR "Lancet Respir Med"[ta] OR "J Crit Care"[ta] OR "Crit Care Resusc"[ta] OR "Ann Intensive Care"[ta]) AND 2006:2025[dp] AND (randomized[tiab] OR randomised[tiab] OR randomization[ti] OR randomisation[ti] OR randomly[tiab] OR clinical trial[pt] OR clinicaltrials.gov[si] OR isrctn[si]) NOT (randomized controlled trial[pt] OR comment[pt] OR editorial[pt] OR letter[pt] OR review[pt] OR meta-analysis[pt] OR news[pt] OR published erratum[pt] OR systematic review[pt])`
 
-Annals of Intensive Care has no publication-type tags in PubMed and enters through query 2 only.
+In this search, query 1 returned no record from Annals of Intensive Care (its records carried no trial
+publication type in PubMed); its reports entered through query 2 only.

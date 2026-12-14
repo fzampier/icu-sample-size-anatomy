@@ -47,7 +47,7 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   but its terms of reuse could not be confirmed, 13). Twelve reports of the earlier list were excluded
   after the full text was read (amendment 2, item 7). Reports are identified by PubMed ID. The
   registry numbers are those in the PubMed record of each report; a blank field (646 reports) means
-  that the record carries none, not that the trial was unregistered. Twenty-five reports have no DOI.
+  that the record carries none, not that the trial was unregistered. Twenty-five records lack a DOI in this list.
 
 Each prompt is the instruction given to the models, as a template: the text of the report, the names of its files or images, and the wording a given model's interface needs around them were added at each call. Code, extracted data and results will be added
 at publication. Article text is not shared.
