@@ -72,9 +72,17 @@ the P value replaced. The other 5 stand.
 The name that each extractor had given to the first primary outcome was coded into one of nine labels
 (ventilator-free days; other free-day outcomes; mortality; composite including death; duration of support
 or stay; clinical event; physiological or laboratory measure; score or patient-reported outcome; other),
-with an order of precedence, fixed before the coding. Names were coded without the reports by the two
-extractors and by a panel of nine models; where the two extractors' names for a report carried different
-labels, the adjudicating model read the report. For reporting, free-day outcomes are combined, and scores
+with an order of precedence, fixed before the coding. The names were coded without the reports: by the two
+extractors, for names that came from reports read on subscription accounts, and by a panel of nine models,
+for every name. A name took the label on which the two extractors agreed; otherwise the panel's majority
+label if it was one of the two; otherwise the adjudicating model chose between the two. Names that came
+only from reports read by the panel alone took the panel's majority label. A report then took the label of
+its extractors' names; where the two names carried different labels, the adjudicating model read the
+report. A report read by the panel alone took the majority label of the names its panel readers had given.
+In the final set, 972 of 1,157 names were coded by both extractors and 185 by the panel only; of the 645
+included reports, the category came from agreeing labels in 552, from the one extractor who named an
+outcome in 9, from the adjudicating model's reading of the report in 20, from the panel readers' names in
+62 and from the investigator in 2. For reporting, free-day outcomes are combined, and scores
 are combined with other outcomes. After the medians by category were seen, mortality, composites including
 death and free-day outcomes were also reported together as outcomes that include death; the median ratio
 was near zero in each of the three. Early stopping, its reasons and whether a rule or monitoring
@@ -229,4 +237,4 @@ analysis belongs to the later report on trial characteristics.
 
 The prompts are shared with the study materials.
 
-Revisions to this text. In item 9, three sentences of the plan (the limits on figure images, the units counted, and that no document is sought beyond those held with the report) were corrected on 12 December 2026, after the run, to state what the prompts and the program fixed before the run already did; they are clarifications made afterwards, not earlier decisions. On 13 December 2026 the references to an open licence in items 3 and 6 to 9 were replaced by the rule actually applied, namely whether the terms of use of the copy held allowed reading on subscription accounts (Creative Commons licences, PubMed Central author manuscripts, publishers' grants of reuse and the PubMed Central open-access subset); the account of the full run in item 9 was made more specific; item 5 now names the descriptive summary of participant flow carried by the first report; item 6 gives the number of trials with a difference in medians against an assumed difference in means in the final analysis; and item 7 states that disagreements on the ten added reports went directly to the adjudicating model. No rule or result changed.
+Revisions to this text. In item 9, three sentences of the plan (the limits on figure images, the units counted, and that no document is sought beyond those held with the report) were corrected on 12 December 2026, after the run, to state what the prompts and the program fixed before the run already did; they are clarifications made afterwards, not earlier decisions. On 13 December 2026 the references to an open licence in items 3 and 6 to 9 were replaced by the rule actually applied, namely whether the terms of use of the copy held allowed reading on subscription accounts (Creative Commons licences, PubMed Central author manuscripts, publishers' grants of reuse and the PubMed Central open-access subset); the account of the full run in item 9 was made more specific; item 5 now names the descriptive summary of participant flow carried by the first report; item 6 gives the number of trials with a difference in medians against an assumed difference in means in the final analysis; item 7 states that disagreements on the ten added reports went directly to the adjudicating model; and item 4 separates the coding of outcome names from the assignment of a category to each report and gives the final counts. These counts include three reports read by the panel alone that had been left without a category and were assigned one on 13 December 2026 by the rule of item 4 (two free-day outcomes and one mortality outcome); the results by outcome include them, and no effect ratio changed. No rule changed.
