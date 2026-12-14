@@ -27,6 +27,9 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   report where these were held), recruitment and the basis of the sample-size calculation.
 - `amendments/clarification-search-queries.md` (13 December 2026): the two PubMed queries in full for each
   journal group; in the registration form the second query shows empty parentheses in place of the journal terms.
+- `amendments/methods-note-2026-12-13.md` (13 December 2026): two procedures not described in the protocol or
+  its amendments, with their dates: the comparison of included and other eligible reports on registry records
+  (one registry record per report), and the re-read of pilot work in seven reports.
 - `prompts/screening/`: the prompts given to the language models that screened PubMed records:
   primary trial report (v0.3), human participants (v0.1) and critically ill at randomization (v0.3).
 - `prompts/extraction/`: the prompts given to the language models that extracted data from full
@@ -59,6 +62,10 @@ at publication. Article text is not shared.
   prompts, and the list of eligible reports.
 - 1.2.0 (12 December 2026): amendment 2, extraction prompts 8 to 11, check prompts 11 and 12, and the
   list of eligible reports after the exclusions of amendment 2.
+- 1.2.1 (13 December 2026): wording of amendment 2 revised (its last paragraph describes the revisions), the two
+  PubMed search queries in full, a methods note on the registry comparison and on the re-read of pilot work in
+  seven reports, check prompt 13, and descriptions of the prompts as instruction templates. The list of
+  eligible reports is unchanged.
 
 ## Licence
 
