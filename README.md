@@ -39,7 +39,7 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
   continuous effects, early stopping, number randomized, the planned-totals re-read, posterior
   probabilities in Bayesian trials and, under amendment 2, the direction of the assumptions in trials
-  with a significant result and the category of the primary outcome). The first line of each file states what input followed the
+  with a significant result, the category of the primary outcome and, on 13 December 2026, pilot work cited in seven reports). The first line of each file states what input followed the
   instructions.
 - `reports/eligible_reports.csv`: the 1,651 eligible reports (PubMed ID, DOI, journal, year, registry
   numbers, journal group), whether each was included (645) and, if not, why (no open-access full
