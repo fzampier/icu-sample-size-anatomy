@@ -66,6 +66,8 @@ at publication. Article text is not shared.
   PubMed search queries in full, a methods note on the registry comparison and on the re-read of pilot work in
   seven reports, check prompt 13, and descriptions of the prompts as instruction templates. The list of
   eligible reports is unchanged.
+- 1.2.2 (18 December 2026): same content as 1.2.1, issued again because version 1.2.1 was not archived on
+  Zenodo. Only this entry and the version number of the record changed.
 
 ## Licence
 
