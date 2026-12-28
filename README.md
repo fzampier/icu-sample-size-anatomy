@@ -25,6 +25,11 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   eligibility after reading the full text and reports left out, a screen of extreme and inconsistent
   values, and a further extraction of the flow of participants (read with the figures of the
   report where these were held), recruitment and the basis of the sample-size calculation.
+  Amendment 3 (22 to 28 December 2026): included and other eligible reports compared on their PubMed abstracts and
+  on funding, and three reports excluded and four values corrected after a further review.
+  Amendment 4 (27 and 28 December 2026): continuous outcomes compared through the P value (sensitivity analysis),
+  whether confidence intervals excluded the assumed effect, and a Bayesian hierarchical model of the true effect
+  as a fraction of the assumed effect.
 - `amendments/clarification-search-queries.md` (13 December 2026): the two PubMed queries in full for each
   journal group; in the registration form the second query shows empty parentheses in place of the journal terms.
 - `amendments/methods-note-2026-12-13.md` (13 December 2026): two procedures not described in the protocol or
@@ -37,18 +42,18 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   (v0.1), funding and back matter (v0.2), and, under amendment 1, planned sample size per group (v0.1),
   design and matched planned and randomized numbers (v0.1), and trial characteristics and PRECIS-2
   (v0.2); under amendment 2, values of the primary outcome in each group (v0.1), flow of
-  participants and recruitment (v0.3), basis of the sample-size calculation (v0.1) and PRECIS-2 scored from the introduction and methods sections of the report alone (v0.1).
+  participants and recruitment (v0.3), basis of the sample-size calculation (v0.1) and PRECIS-2 scored from the introduction and methods sections of the report alone (v0.1); under amendment 3, the comparison of PubMed abstracts (v0.1).
 - `prompts/checks/`: the instructions for the adjudicating model and for the consistency checks
   (outcome direction, event polarity, effect direction, assumed intervention-group rate, units of
   continuous effects, early stopping, number randomized, the planned-totals re-read, posterior
   probabilities in Bayesian trials and, under amendment 2, the direction of the assumptions in trials
   with a significant result, the category of the primary outcome and, on 13 December 2026, pilot work cited in seven reports). The first line of each file states what input followed the
   instructions.
-- `reports/eligible_reports.csv`: the 1,651 eligible reports (PubMed ID, DOI, journal, year, registry
-  numbers, journal group), whether each was included (645) and, if not, why (no open-access full
+- `reports/eligible_reports.csv`: the 1,648 eligible reports (PubMed ID, DOI, journal, year, registry
+  numbers, journal group), whether each was included (642) and, if not, why (no open-access full
   text found, 981; full text not verifiable as the published or accepted version, 12; full text held
   but its terms of reuse could not be confirmed, 13). Twelve reports of the earlier list were excluded
-  after the full text was read (amendment 2, item 7). Reports are identified by PubMed ID. The
+  after the full text was read (amendment 2, item 7), and three more after a further review (amendment 3, item 8). Reports are identified by PubMed ID. The
   registry numbers are those in the PubMed record of each report; a blank field (646 reports) means
   that the record carries none, not that the trial was unregistered. Twenty-five records lack a DOI in this list.
 
@@ -68,6 +73,8 @@ at publication. Article text is not shared.
   eligible reports is unchanged.
 - 1.2.2 (18 December 2026): same content as 1.2.1, issued again because version 1.2.1 was not archived on
   Zenodo. Only this entry and the version number of the record changed.
+- 1.3.0 (28 December 2026): amendments 3 and 4, extraction prompt 12, and the list of eligible reports after the
+  exclusions of amendment 3 (1,648 eligible, 642 included).
 
 ## Licence
 

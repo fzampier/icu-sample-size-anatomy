@@ -231,7 +231,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 19454032,10.1186/cc7890,Crit Care,2009,NCT00505804,critical care,yes,
 19664253,10.1186/cc7990,Crit Care,2009,NCT00481572,critical care,yes,
 19765321,10.1186/cc7967,Crit Care,2009,NCT00123123,critical care,yes,
-19814793,10.1186/cc8123,Crit Care,2009,NCT00882830,critical care,yes,
 19930556,10.1186/cc8178,Crit Care,2009,ISRCTN14110527,critical care,yes,
 19930728,10.1186/cc8181,Crit Care,2009,,critical care,yes,
 19958532,10.1186/cc8191,Crit Care,2009,NCT00965328,critical care,yes,
@@ -305,7 +304,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 20085628,10.1186/cc8844,Crit Care,2010,,critical care,yes,
 20236550,10.1186/cc8919,Crit Care,2010,NCT00935896,critical care,yes,
 20298591,10.1186/cc8924,Crit Care,2010,ISRCTN03037804,critical care,yes,
-20426834,10.1186/cc8987,Crit Care,2010,NCT00882830,critical care,yes,
 20426859,10.1186/cc8989,Crit Care,2010,NCT01014299,critical care,yes,
 20663207,10.1186/cc9203,Crit Care,2010,NCT01017107,critical care,yes,
 20701787,10.1186/cc9222,Crit Care,2010,NCT00673309,critical care,yes,
@@ -1486,7 +1484,6 @@ pmid,doi,journal,year,registry_ids,journal_group,included,reason_not_included
 38901489,10.1016/j.chest.2024.05.031,Chest,2024,NCT03840577,critical care,no,no open-access full text found
 39004217,10.1016/j.chest.2024.06.3794,Chest,2024,NCT05283083,critical care,no,no open-access full text found
 38504251,10.1186/s13054-024-04874-7,Crit Care,2024,,critical care,yes,
-38689346,10.1186/s13054-024-04925-z,Crit Care,2024,NCT03047577,critical care,yes,
 38741134,10.1186/s13054-024-04947-7,Crit Care,2024,,critical care,yes,
 38760833,10.1186/s13054-024-04952-w,Crit Care,2024,NCT05249088,critical care,yes,
 38778416,10.1186/s13054-024-04940-0,Crit Care,2024,NCT04810273,critical care,yes,
