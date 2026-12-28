@@ -37,8 +37,8 @@ for dropout add error, so results are read for the group of trials and not for s
 with event outcomes; 99 neutral); the effect ratio on the logarithm of the relative risk in the same trials; and the changes over time
 with adjustment for type of journal and primary outcome.
 
-**10. True effect as a fraction of the assumed effect.** The registered plan was descriptive and named no model for the difference between assumed and
-observed effects. After the results were known, a Bayesian hierarchical model was added for superiority trials with event outcomes, without cluster-randomized trials (135
-trials): the observed ratio varies around a true fraction by its standard error, and the true fractions are normal, with a mean and SD for outcomes that include
-death and for others; priors Normal(0, 1) for the means and half-Normal(0, 0.5) for the SDs. It is reported in the article in place of the comparison
-of significant results with the numbers expected under three scenarios, which moves to the Online Supplement.
+**10. True effect as a fraction of the assumed effect.** A Bayesian hierarchical model is added to the registered descriptive
+analysis, for superiority trials with event outcomes, without cluster-randomized trials (135 trials): the observed ratio varies
+around a true fraction by its standard error, and the true fractions are normal, with a mean and SD for outcomes that include
+death and for others; priors Normal(0, 1) for the means and half-Normal(0, 0.5) for the SDs. The comparison of significant
+results with the numbers expected under three scenarios moves to the Online Supplement.

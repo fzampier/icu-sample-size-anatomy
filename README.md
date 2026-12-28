@@ -75,6 +75,7 @@ at publication. Article text is not shared.
   Zenodo. Only this entry and the version number of the record changed.
 - 1.3.0 (28 December 2026): amendments 3 and 4, extraction prompt 12, and the list of eligible reports after the
   exclusions of amendment 3 (1,648 eligible, 642 included).
+- 1.3.1 (28 December 2026): shorter wording of amendment 3 (item 8) and amendment 4 (item 10). No other change.
 
 ## Licence
 

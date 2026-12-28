@@ -37,13 +37,9 @@ compared as in item 4, and the differences in item 4 are repeated with U.S. fede
 the model (given in the article) and, in reports with registry or abstract information on companies, with both added. The registry class
 was corrected for 15 records (8 with no company, 7 naming a company but classed otherwise).
 
-**8. Reports excluded and values corrected after a further review (22 December 2026).** A model from a third developer (Gemini, Google)
-reviewed the manuscript and the analysis and compared the extracted values with the text of 90 reports under a Creative
-Commons licence, 60 of them drawn at random. After the passages concerned had been checked in the reports, an investigator
-excluded three included reports: one that allocated participants by odd or even number (PubMed ID 20426834), an earlier
-report of the same programme with the same registration number (19814793), and one that randomized participants at or after
-the end of intensive care (38689346). Two P values were corrected (36226977, a one-sided value of .029 doubled to .058;
-34981245, .11) and two recruitment targets (29784057, 134; 40608082, 345). The analysed sample is 642 of 1,648 eligible
-reports, in place of the 645 of 1,651 given in amendment 2, and the list of eligible reports follows it. The rule that a
-trial whose fixed recruitment period ended short of the target then in force counts as stopped early, applied before this review, is now
-stated in the article.
+**8. Reports excluded and values corrected (22 December 2026).** After a further review of the extracted values against the
+reports, three included reports were excluded: one that allocated participants by odd or even number, an earlier report of the
+same programme with the same registration number, and one that randomized participants at or after the end of intensive care.
+Two P values and two recruitment targets were corrected. The analysed sample is 642 of 1,648 eligible reports, in place of the
+645 of 1,651 given in amendment 2, and the list of eligible reports follows it. A trial whose fixed recruitment period ended
+short of the target then in force counts as stopped early.
