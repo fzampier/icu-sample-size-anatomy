@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Figures 4 and 5B – Online</title>
+<meta name="claude:search" content="Interactive dot plot of 256 randomized trials in critical care, showing each observed effect as a percentage of the effect assumed in the sample size calculation. Hover, tap or search to see a trial's name, comparison, outcome, results and link. White page with purple and green dots in four zones. A second plot joins the observed and estimated true effect of 41 positive trials.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--obs:light-dark(#c2255c,#ff7aa5);--est:light-dark(#2a5fa5,#7db2f5);--bg:light-dark(#fff,#16151b);--ink:light-dark(#1c1c1c,#f2f0f5);--ink2:light-dark(#5a5a5a,#b5b0bf);--opp:light-dark(#f3e9e4,#33251f);--ok:light-dark(#e6eef7,#1c2a3b);--rule:light-dark(#8a8a8a,#85808f);--death:light-dark(#6a4ce2,#a58fff);--other:light-dark(#008f73,#2fd3ae);--card:light-dark(#fff,#24222c)}
@@ -32,7 +33,7 @@ h2{margin-top:52px}.bar{stroke:var(--rule);stroke-width:2}.row{cursor:pointer;tr
 <div class="scroll"><svg id="plot" role="group" aria-label="Dot plot of 256 trials in four zones, by outcome type"></svg></div>
 <p style="margin-top:14px">Filled dots: P &lt; .05. Open dots: P of .05 or more, or not reported. Thick bars are medians. Dots at either edge lie beyond the axis; their card gives the exact value.</p>
 <h2 id="figure-5b">Figure 5B – Online</h2>
-<p>The 41 superiority trials with event outcomes whose 95% CI favoured the intervention. Each line joins the observed effect and the true effect estimated by the Bayesian hierarchical model. Vertical bars mark the medians.</p>
+<p>The 41 superiority trials with event outcomes whose 95% CI, recalculated from the event rates without adjustment, favoured the intervention, whatever the reported P value. Each line joins the observed effect and the true effect estimated by the Bayesian hierarchical model. Vertical bars mark the medians.</p>
 <div class="scroll"><svg id="pairs" role="group" aria-label="Observed and estimated true effect of 41 trials, by outcome type"></svg></div>
 <p style="margin-top:14px">Companion to <a href="https://github.com/fzampier/icu-sample-size-anatomy" style="color:inherit">Sample size assumptions and their realization in critical care randomized trials</a>.</p>
 </main><div id="tip" role="status" hidden></div>
