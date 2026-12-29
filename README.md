@@ -57,7 +57,8 @@ Fernando G. Zampieri, Justin A. Ezekowitz, Sean M. Bagshaw. University of Albert
   registry numbers are those in the PubMed record of each report; a blank field (646 reports) means
   that the record carries none, not that the trial was unregistered. Twenty-five records lack a DOI in this list.
 
-- `docs/`: the online version of Figure 4 of the article, with the assumed and observed effects of 256 trials:
+- `docs/`: the online versions of Figures 4 and 5B of the article, with the assumed and observed effects of 256 trials
+  and the estimated true effects of 41:
   <https://fzampier.github.io/icu-sample-size-anatomy/>.
 
 Each prompt is the instruction given to the models, as a template: the text of the report, the names of its files or images, and the wording a given model's interface needs around them were added at each call. Code and the remaining extracted data and
